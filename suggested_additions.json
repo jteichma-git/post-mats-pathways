@@ -1,180 +1,122 @@
 {
-  "scan_date": "2026-11-23T20:53:59.371588+00:00",
-  "total_found": 14,
+  "scan_date": "2026-11-30T21:57:58.503833+00:00",
+  "total_found": 10,
   "suggestions": [
     {
-      "name": "NNsight + NDIF",
-      "url": "https://nnsight.net/blog/2026/11/20/opening-the-box-of-inkling-2-mini-using-nnsight-ndif/",
-      "relevance_score": 3,
-      "category": "community",
-      "description": "Blog post announcing remote white-box access to interpretable looped transformer models (Inkling 2 Mini) via NNsight and the National Deep Inference Fabric, including a community interpretability challenge for developing new lenses for looped architectures.",
-      "status": "open",
-      "deadline": null,
-      "topics": [],
-      "source": "slack"
-    },
-    {
-      "name": "NDIF \u2014 Looped Lens Challenge",
-      "url": "https://ndif.us/looped-lens-challenge/",
-      "relevance_score": 4,
-      "category": "community",
-      "description": "Open interpretability competition: build a <strong>lens</strong> that reveals what Thinking Machines' looped open-weights model <strong>Inkling 2 Mini</strong> computes but doesn't write out. Run remotely on the National Deep Inference Fabric (NDIF) with a free API key; results go on a public leaderboard.",
-      "status": "open",
-      "deadline": "Rolling",
-      "topics": [],
-      "source": "slack"
-    },
-    {
-      "name": "Verification Arena",
-      "url": "https://github.com/sg-ai-safety-hub/verification-arena",
-      "relevance_score": 4,
-      "category": "community",
-      "description": "An open-source testbed for compute verification approaches designed to distinguish between inference and training on GPUs, with blue team/red team competitions to develop and stress-test verification schemes. Directly addresses AI safety concerns around compute governance and model training verification.",
-      "status": "open",
-      "deadline": null,
-      "topics": [
-        "security"
-      ],
-      "source": "slack"
-    },
-    {
-      "name": "Staffing the New Congress \u2014 Guide for AI Safety Applicants",
-      "url": "https://congress.safeai.org/go/guide",
-      "relevance_score": 4,
-      "category": "career-resources",
-      "description": "Living guide for AI safety people applying to join the staffs of newly elected <strong>U.S. Congress</strong> members and governors, who are hiring over the next <strong>2\u20133 months</strong>. Covers eligibility (most paid roles need U.S. citizenship), which jobs and offices to target, and where to send a resume.",
-      "status": "open",
-      "deadline": "Rolling",
-      "topics": [
-        "governance"
-      ],
-      "source": "slack"
-    },
-    {
-      "name": "FAR.AI",
-      "url": "http://FAR.AI",
+      "name": "AI Safety Founders: Cofounding Sprint",
+      "url": "https://aisafetyfounders.com/cofounding-sprint",
       "relevance_score": 5,
-      "category": "community",
-      "description": "FAR.AI is a research and education nonprofit focused on ensuring advanced AI is trustworthy, secure and beneficial. It hosts events, runs research programs, and provides grantmaking and collaborative workspace (FAR.Labs) for researchers developing solutions to AI risks.",
-      "status": "open",
+      "category": "startups",
+      "description": "A program run by AI Safety Founders, a community for AI safety startups, that supports people founding AI safety organisations. The page content was truncated, so specific format and terms could not be confirmed.",
+      "status": "unknown",
+      "deadline": null,
+      "topics": [],
+      "source": "slack"
+    },
+    {
+      "name": "Frontier Design (Responsible AI)",
+      "url": "https://www.imaginefrontier.com/responsible-ai",
+      "relevance_score": 4,
+      "category": "jobs",
+      "description": "Frontier Design is a for-profit firm offering responsible AI services, including red-teaming, model evaluations, catastrophic and biological risk benchmarking, safeguards, and AI governance design for AI labs and organisations. AI safety and catastrophic-risk evaluation are a major part of its mission, though it is a services company rather than a research lab or fellowship.",
+      "status": "unknown",
       "deadline": null,
       "topics": [
-        "security",
+        "biosecurity",
         "governance"
       ],
       "source": "slack"
     },
     {
-      "name": "Frontier AI Safety Act (FASIA)",
-      "url": "https://sd13.senate.ca.gov/news/press-release/october-20-2026/senator-becker-introduces-first-its-kind-legislation-to-make-ai",
-      "relevance_score": 3,
-      "category": "policy-internships",
-      "description": "California state legislation requiring major frontier AI developers to publish and meet minimum standards for allocating R&D computing resources to AI safety research, with independent verification and reporting requirements.",
+      "name": "M3 Fellowship",
+      "url": "https://m3fellowship.com/",
+      "relevance_score": 5,
+      "category": "fellowships",
+      "description": "A part-time, funded AI security fellowship for senior security professionals to scope and build projects reducing catastrophic risks from advanced AI, starting with a funded week-long residency in London and followed by a stipended build phase with demo day and post-program support.",
       "status": "upcoming",
-      "deadline": null,
+      "deadline": "Priority review by Dec 13 (rolling admissions; program dates Feb 7-13, 2027)",
       "topics": [
-        "governance"
-      ],
-      "source": "slack"
-    },
-    {
-      "name": "Mycelium \u2014 Research Scientist / Engineer",
-      "url": "https://www.projectmycelium.ai/careers/research-scientist-engineer",
-      "relevance_score": 4,
-      "category": "jobs",
-      "description": "Full-time ML research on <strong>robust moral values</strong> in AI systems, with a focus on animal welfare and neglected moral patients: building benchmarks, evals and empirical research. Bay Area preferred, remote considered. <strong>$130K\u2013$225K</strong> (senior <strong>$225K\u2013$320K</strong>).",
-      "status": "open",
-      "deadline": "Dec 1, 2026 (rolling review)",
-      "topics": [],
-      "source": "slack"
-    },
-    {
-      "name": "CNAS Technology and National Security Program - Fellow / Senior Fellow",
-      "url": "https://marketing.cnas.org/t/d-l-wtutrhk-tijlgiuti-m/",
-      "relevance_score": 4,
-      "category": "jobs",
-      "description": "CNAS is hiring a Fellow/Senior Fellow to lead research on AI compute governance, including monitoring, allocation, and control of computing power for national security. The role involves developing policy recommendations on AI hardware, chip supply chains, export controls, and data center infrastructure.",
-      "status": "open",
-      "deadline": null,
-      "topics": [
-        "governance",
         "security"
       ],
       "source": "slack"
     },
     {
-      "name": "CNAS AI Policy Lab - AI Policy Associate / AI Policy Researcher",
-      "url": "https://marketing.cnas.org/t/d-l-wtutrhk-tijlgiuti-q/",
-      "relevance_score": 4,
-      "category": "jobs",
-      "description": "CNAS is hiring an AI Policy Associate/Researcher to conduct technically rigorous policy research on risks from advanced AI systems, including alignment challenges, cybersecurity, biosecurity, and loss of control risks, to inform U.S. national security policymakers.",
+      "name": "M3 Fellowship",
+      "url": "https://lnkd.in/p/e8iyCaVF",
+      "relevance_score": 5,
+      "category": "fellowships",
+      "description": "A paid fellowship offering $100/hr for three months to pursue an independent AI security project, with fellows owning their project direction and an all-expenses-paid week in London for orientation, expert mentoring, and red-teaming. Early applications have just opened, and the program reports that 6 of 7 first-cohort fellows now work full-time in AI security.",
       "status": "open",
       "deadline": null,
       "topics": [
-        "governance",
-        "security",
-        "biosecurity"
+        "security"
       ],
       "source": "slack"
     },
     {
-      "name": "CNAS AI Policy Lab - Fellow/Senior Fellow, Competition Policy and AI",
-      "url": "https://marketing.cnas.org/t/d-l-wtutrhk-tijlgiuti-a/",
-      "relevance_score": 4,
-      "category": "jobs",
-      "description": "CNAS is hiring a Fellow or Senior Fellow to lead research on competition policy and AI, examining whether current competition frameworks are fit for purpose in the era of advancing AI capabilities. The role involves developing policy recommendations on economic and national security impacts of competition policy on safe and secure AI development.",
+      "name": "SPAR",
+      "url": "https://sparai.org/mentors",
+      "relevance_score": 5,
+      "category": "fellowships",
+      "description": "A fully remote, three-month fellowship that pairs fellows with mentors leading projects on risks from advanced AI, including misalignment science, AI policy, and securing model weights. Organizations and mentors can apply to host projects for the Spring 2027 round.",
       "status": "open",
-      "deadline": null,
-      "topics": [
-        "governance"
-      ],
+      "deadline": "November 30",
+      "topics": [],
       "source": "slack"
     },
     {
-      "name": "AI Security Institute (AISI)",
-      "url": "https://lnkd.in/exCvg_CK",
+      "name": "Center for AI Security (CeSIA) Careers",
+      "url": "https://cesia.org/en/careers/",
       "relevance_score": 5,
       "category": "jobs",
-      "description": "The AI Security Institute is hiring a Head of Private Office and Private Secretaries to work directly with senior leadership at the world's largest government AI safety team, supporting organizational operations and strategy.",
+      "description": "Careers page of CeSIA, a Paris-founded nonprofit that advises policymakers on severe AI risks and runs AI risk measurement tools such as a Code of Practice Compliance Tracker. The page lists open roles, including a remote Technical AI Governance Researcher position (EUR 65k-80k, apply by Dec. 15, 2026).",
       "status": "open",
-      "deadline": null,
+      "deadline": "2026-12-15",
       "topics": [
-        "governance",
-        "security"
+        "governance"
       ],
       "source": "slack"
     },
     {
-      "name": "Agentic AI Safety Research Harness User Study",
-      "url": "https://tally.so/r/zEx8V1",
-      "relevance_score": 3,
+      "name": "Chips for Humanity",
+      "url": "https://survey.chipsforhumanity.org",
+      "relevance_score": 4,
       "category": "community",
-      "description": "A user research study testing a new research harness tool designed for agentic AI safety research. Participants join a 2-hour remote session to use the harness on ongoing research projects and provide feedback via survey.",
-      "status": "open",
+      "description": "A survey from Chips for Humanity asking how much compute people need, gathering input on compute access for AI safety work. It is an information-gathering form rather than an application or hiring opportunity.",
+      "status": "unknown",
       "deadline": null,
       "topics": [],
       "source": "slack"
     },
     {
-      "name": "Meridian Labs \u2014 Member of Technical Staff, Research",
-      "url": "https://meridianlabs.ai/careers/mts-research",
-      "relevance_score": 4,
-      "category": "jobs",
-      "description": "Meridian Labs builds open-source evaluation tools (<strong>Inspect AI</strong>, Inspect Scout, Petri) used by AI Security Institutes in five countries and by METR, Apollo and Redwood. Research role on automated alignment audits, agent monitoring and transcript analysis.",
-      "status": "open",
-      "deadline": "Rolling",
-      "topics": [
-        "security"
-      ],
-      "source": "slack"
-    },
-    {
-      "name": "Strep A Vaccine Fund",
-      "url": "https://coefficientgiving.org/funds/strep-a-vaccine-fund/",
+      "name": "Coefficient Giving (Our Approach)",
+      "url": "https://coefficientgiving.org/our-approach/",
       "relevance_score": 3,
       "category": "grants",
-      "description": "A $200 million fund supporting vaccine development against Strep A, one of the world's most neglected infectious diseases. Provides grants for research across the vaccine development pipeline, from basic science to clinical trials and deployment preparation.",
-      "status": "open",
+      "description": "A philanthropic funder that allocates resources across multiple cause areas using cause prioritization and worldview diversification. This page describes its general giving philosophy and does not itself name AI safety or governance programs in the excerpt provided.",
+      "status": "unknown",
+      "deadline": null,
+      "topics": [],
+      "source": "grant-page"
+    },
+    {
+      "name": "Coefficient Giving",
+      "url": "https://coefficientgiving.org/about-us/",
+      "relevance_score": 3,
+      "category": "grants",
+      "description": "A philanthropic funder and advisor that has directed over $8 billion in grants across cause areas, and it advises donors on high-impact giving. This page does not explicitly describe AI safety work, so the score reflects its known grantmaking in AI safety as one of several focus areas.",
+      "status": "unknown",
+      "deadline": null,
+      "topics": [],
+      "source": "grant-page"
+    },
+    {
+      "name": "Biosecurity & Pandemic Preparedness Fund (Coefficient Giving)",
+      "url": "https://www.openphilanthropy.org/funds/biosecurity-pandemic-preparedness/",
+      "relevance_score": 5,
+      "category": "grants",
+      "description": "A dedicated philanthropic funding area from Coefficient Giving (formerly Open Philanthropy) that supports work building resilience against biological risk, including pandemic prevention and AI-enabled biological risk. The page notes the funder is urgently scaling its work on AI and biosecurity.",
+      "status": "unknown",
       "deadline": null,
       "topics": [
         "biosecurity"
