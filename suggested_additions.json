@@ -1,121 +1,127 @@
 {
-  "scan_date": "2026-11-30T21:57:58.503833+00:00",
-  "total_found": 10,
+  "scan_date": "2026-12-07T22:27:56.806236+00:00",
+  "total_found": 11,
   "suggestions": [
     {
-      "name": "AI Safety Founders: Cofounding Sprint",
-      "url": "https://aisafetyfounders.com/cofounding-sprint",
-      "relevance_score": 5,
-      "category": "startups",
-      "description": "A program run by AI Safety Founders, a community for AI safety startups, that supports people founding AI safety organisations. The page content was truncated, so specific format and terms could not be confirmed.",
+      "name": "Transect",
+      "url": "https://www.aisi.gov.uk/blog/transect-making-large-scale-agentic-evaluations-easier-to-understand",
+      "relevance_score": 3,
+      "category": "community",
+      "description": "Transect is an open-source Python tool from the UK AI Security Institute, built with Meridian Labs, that helps evaluators review and verify agentic AI evaluation transcripts. It is a tool release rather than an application-based opportunity.",
       "status": "unknown",
       "deadline": null,
       "topics": [],
       "source": "slack"
     },
     {
-      "name": "Frontier Design (Responsible AI)",
-      "url": "https://www.imaginefrontier.com/responsible-ai",
-      "relevance_score": 4,
-      "category": "jobs",
-      "description": "Frontier Design is a for-profit firm offering responsible AI services, including red-teaming, model evaluations, catastrophic and biological risk benchmarking, safeguards, and AI governance design for AI labs and organisations. AI safety and catastrophic-risk evaluation are a major part of its mission, though it is a services company rather than a research lab or fellowship.",
-      "status": "unknown",
-      "deadline": null,
-      "topics": [
-        "biosecurity",
-        "governance"
-      ],
-      "source": "slack"
-    },
-    {
-      "name": "M3 Fellowship",
-      "url": "https://m3fellowship.com/",
+      "name": "ARGUS Benchmark",
+      "url": "https://argus-benchmark.github.io/",
       "relevance_score": 5,
-      "category": "fellowships",
-      "description": "A part-time, funded AI security fellowship for senior security professionals to scope and build projects reducing catastrophic risks from advanced AI, starting with a funded week-long residency in London and followed by a stipended build phase with demo day and post-program support.",
-      "status": "upcoming",
-      "deadline": "Priority review by Dec 13 (rolling admissions; program dates Feb 7-13, 2027)",
-      "topics": [
-        "security"
-      ],
-      "source": "slack"
-    },
-    {
-      "name": "M3 Fellowship",
-      "url": "https://lnkd.in/p/e8iyCaVF",
-      "relevance_score": 5,
-      "category": "fellowships",
-      "description": "A paid fellowship offering $100/hr for three months to pursue an independent AI security project, with fellows owning their project direction and an all-expenses-paid week in London for orientation, expert mentoring, and red-teaming. Early applications have just opened, and the program reports that 6 of 7 first-cohort fellows now work full-time in AI security.",
+      "category": "community",
+      "description": "A open call for submissions to a benchmark of realistic, hard-to-detect LLM misbehaviors for evaluating and developing robust LLM monitors, with accepted task authors invited as co-authors on the technical report. Decisions are expected April 1, 2027 and the benchmark is due for release May 15, 2027.",
       "status": "open",
       "deadline": null,
-      "topics": [
-        "security"
-      ],
-      "source": "slack"
-    },
-    {
-      "name": "SPAR",
-      "url": "https://sparai.org/mentors",
-      "relevance_score": 5,
-      "category": "fellowships",
-      "description": "A fully remote, three-month fellowship that pairs fellows with mentors leading projects on risks from advanced AI, including misalignment science, AI policy, and securing model weights. Organizations and mentors can apply to host projects for the Spring 2027 round.",
-      "status": "open",
-      "deadline": "November 30",
       "topics": [],
       "source": "slack"
     },
     {
-      "name": "Center for AI Security (CeSIA) Careers",
-      "url": "https://cesia.org/en/careers/",
-      "relevance_score": 5,
-      "category": "jobs",
-      "description": "Careers page of CeSIA, a Paris-founded nonprofit that advises policymakers on severe AI risks and runs AI risk measurement tools such as a Code of Practice Compliance Tracker. The page lists open roles, including a remote Technical AI Governance Researcher position (EUR 65k-80k, apply by Dec. 15, 2026).",
-      "status": "open",
-      "deadline": "2026-12-15",
-      "topics": [
-        "governance"
-      ],
-      "source": "slack"
-    },
-    {
-      "name": "Chips for Humanity",
-      "url": "https://survey.chipsforhumanity.org",
+      "name": "ICINAi (International Consortium for Interpretable AI)",
+      "url": "http://icinai.org",
       "relevance_score": 4,
       "category": "community",
-      "description": "A survey from Chips for Humanity asking how much compute people need, gathering input on compute access for AI safety work. It is an information-gathering form rather than an application or hiring opportunity.",
+      "description": "A consortium of researchers and industry members building evidence-based interpretability methods, shared infrastructure, and a scientific commons, with a focus on detecting deception and hidden goals in AI systems. It is assembling its founding academic and industry membership.",
+      "status": "expression_of_interest",
+      "deadline": null,
+      "topics": [],
+      "source": "slack"
+    },
+    {
+      "name": "OpenAI Embedded Assessments (First Phase)",
+      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+      "relevance_score": 4,
+      "category": "community",
+      "description": "OpenAI's first phase of embedded assessments, in which independent assessors (Apollo Research, METR, Transluce, Goodfire) get deep internal access to evaluate alignment and safeguards for its models. It is a lab-run oversight program, not an open application or hiring opportunity.",
       "status": "unknown",
       "deadline": null,
       "topics": [],
       "source": "slack"
     },
     {
-      "name": "Coefficient Giving (Our Approach)",
-      "url": "https://coefficientgiving.org/our-approach/",
+      "name": "AEF-1 Standard (AI Evaluator Forum)",
+      "url": "https://aievaluatorforum.org/initiatives/minimum-operating-conditions",
+      "relevance_score": 4,
+      "category": "community",
+      "description": "AEF-1 is a published standard and checklist that independent third-party AI evaluators can use to demonstrate independence, access, and transparency in their evaluations. It is used by Forum members and has been endorsed by the EU AI Office as a way to meet independence provisions of the General-Purpose AI Code of Practice.",
+      "status": "open",
+      "deadline": null,
+      "topics": [
+        "governance"
+      ],
+      "source": "slack"
+    },
+    {
+      "name": "Robocurve",
+      "url": "http://robocurve.org",
       "relevance_score": 3,
-      "category": "grants",
-      "description": "A philanthropic funder that allocates resources across multiple cause areas using cause prioritization and worldview diversification. This page describes its general giving philosophy and does not itself name AI safety or governance programs in the excerpt provided.",
+      "category": "jobs",
+      "description": "Public benefit corporation that runs real-world evaluations of physical AI and reports frontier robotics safety and capabilities to the public. The page is mostly capability benchmarking, with safety as a stated but secondary focus.",
       "status": "unknown",
       "deadline": null,
       "topics": [],
-      "source": "grant-page"
+      "source": "slack"
     },
     {
-      "name": "Coefficient Giving",
-      "url": "https://coefficientgiving.org/about-us/",
+      "name": "Intelligence Rising",
+      "url": "https://www.intelligencerising.org",
+      "relevance_score": 4,
+      "category": "fellowships",
+      "description": "An educational AI strategy roleplay workshop that lets policymakers and tech leaders explore competitive dynamics, safety, and governance risks in AI development. The page also advertises the ASI Takeoff Facilitation Fellowship, which is accepting applications.",
+      "status": "open",
+      "deadline": "20 December",
+      "topics": [
+        "governance"
+      ],
+      "source": "slack"
+    },
+    {
+      "name": "ASI Takeoff Facilitation Fellowship",
+      "url": "https://tally.so/r/X50MWV",
       "relevance_score": 3,
-      "category": "grants",
-      "description": "A philanthropic funder and advisor that has directed over $8 billion in grants across cause areas, and it advises donors on high-impact giving. This page does not explicitly describe AI safety work, so the score reflects its known grantmaking in AI safety as one of several focus areas.",
+      "category": "fellowships",
+      "description": "Expression of interest form for a fellowship with a January cohort, rolling applications, and travel and accommodation covered. The page does not describe the program's mission, so its AI safety focus is unclear from this content alone.",
+      "status": "expression_of_interest",
+      "deadline": "20 December (rolling; applications reviewed as they arrive)",
+      "topics": [],
+      "source": "slack"
+    },
+    {
+      "name": "Hackathon: Grantmaking 50x",
+      "url": "https://mangrove.one/hackathon/grantmaking-50x",
+      "relevance_score": 4,
+      "category": "community",
+      "description": "A hybrid hackathon (December 11-13, 2026) where participants build tools to improve AI safety grantmaking, such as launch, evaluation, and distribution tools for funders and grantees. Prizes range from $50 to $1,000.",
+      "status": "upcoming",
+      "deadline": "2026-12-11",
+      "topics": [],
+      "source": "slack"
+    },
+    {
+      "name": "MANTA Benchmark (Animal Welfare Reasoning Leaderboard)",
+      "url": "https://www.mantabench.org/",
+      "relevance_score": 3,
+      "category": "community",
+      "description": "A multi-turn adversarial benchmark and public leaderboard that measures whether LLMs maintain animal welfare values under user pushback, with results, a dataset, and Inspect evaluations available. It is an alignment-style evaluation of value stability, but its focus is animal welfare rather than AI safety as a field.",
       "status": "unknown",
       "deadline": null,
       "topics": [],
-      "source": "grant-page"
+      "source": "slack"
     },
     {
-      "name": "Biosecurity & Pandemic Preparedness Fund (Coefficient Giving)",
-      "url": "https://www.openphilanthropy.org/funds/biosecurity-pandemic-preparedness/",
-      "relevance_score": 5,
+      "name": "Coefficient Giving (formerly Open Philanthropy)",
+      "url": "https://www.openphilanthropy.org/funds/global-growth/",
+      "relevance_score": 3,
       "category": "grants",
-      "description": "A dedicated philanthropic funding area from Coefficient Giving (formerly Open Philanthropy) that supports work building resilience against biological risk, including pandemic prevention and AI-enabled biological risk. The page notes the funder is urgently scaling its work on AI and biosecurity.",
+      "description": "A philanthropic funder that directs grants across many cause areas, including a dedicated Navigating Transformative AI fund focused on making AI safe and well-governed. The page itself is for its Global Growth fund, which is not AI safety focused.",
       "status": "unknown",
       "deadline": null,
       "topics": [
