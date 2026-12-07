@@ -5,8 +5,8 @@
     "category": "community",
     "current_status": "unknown",
     "current_deadline": "",
-    "current_details": "Curated guide to upskilling in technical AI safety, with <strong>67</strong> resources covering overviews, courses (ARENA, BlueDot, Karpathy), project ideas, researcher advice, fellowships and organisations. Free and self-paced, with <strong>free</strong> one-on-one career advising available.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "A curated guide to upskilling in technical AI safety, with <strong>67</strong> resources covering overviews, courses (ARENA, BlueDot, Karpathy), project ideas, researcher advice, fellowships and organisations. <strong>Free</strong> and self-paced, with <strong>free</strong> one-on-one career advising available.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -14,11 +14,11 @@
       "location": "",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "deadline_iso": "",
     "auto_tags": [],
-    "content_hash": "c7ac12e15223de71cb962852be4bec796256d8906752caf872c74011b7ffd373",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "60fa87a4c78b62e7b191eca8188aac2c7230dafcfce8032dc3c87db6d2e41948",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "80K Hours AI Safety Career Review",
@@ -27,7 +27,7 @@
     "current_status": "unknown",
     "current_deadline": "",
     "current_details": "Career review of technical AI safety research, covering empirical and theoretical paths. Empirical roles suit <strong>strong software engineers</strong>, even without ML backgrounds; theoretical roles suit <strong>strong maths or theoretical CS</strong> backgrounds.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -47,8 +47,8 @@
     "category": "community",
     "current_status": "open",
     "current_deadline": "Updated continuously",
-    "current_details": "Directory of <strong>131</strong> AI safety training programs, including fellowships, bootcamps, courses and workshops, online and in person. <strong>65</strong> are upcoming, filterable by stipend, length, entry bar and location.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "Directory of <strong>129</strong> AI safety training programs, including fellowships, bootcamps, courses and workshops, online and in person. <strong>62</strong> are upcoming, filterable by stipend, length, entry bar and location.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -56,11 +56,11 @@
       "location": "",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "deadline_iso": "",
     "auto_tags": [],
-    "content_hash": "a805bcc9bb853ba41cf8df4167c5fd4abdae2c20a474d4bd1e7a9377b48055ab",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "2eda8f1ef6cf2c723421e5679eae9c6fa157ef5c1804d8c446f3109544f5556e",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "AISafety.com Self-Study",
@@ -68,8 +68,8 @@
     "category": "community",
     "current_status": "unknown",
     "current_deadline": "",
-    "current_details": "A curated directory of <strong>33</strong> self-study curricula and reading lists for learning AI safety independently. Entries range from general introductions, such as DeepMind's <strong>75-minute</strong> AGI Safety Short Course, to technical alignment, governance and strategy material.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "A curated directory of <strong>34</strong> self-study curricula and reading lists for learning AI safety independently, from general introductions like DeepMind's <strong>75-minute</strong> AGI Safety Short Course to technical alignment, governance and strategy material.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -77,50 +77,50 @@
       "location": "",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "deadline_iso": "",
     "auto_tags": [],
-    "content_hash": "c197f67c92d35daf07983c45bd8830bcf799a1c0e0b194ab43f593da47185cf3",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "17b28f9c24334104400f95cc9d06461d57f2593c6df9b6ce1e62b3a42a7e8296",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Apart Research Hackathons",
     "url": "https://apartresearch.com/",
     "category": "community",
     "current_status": "upcoming",
-    "current_deadline": "Sprint: Dec 4–6, 2026",
-    "current_details": "Weekend research hackathons open to anyone, online and at local in-person sites. The <strong>next Sprint</strong> covers Threat Intelligence & Threat Modelling. Standout participants are invited to Apart Studio, the route into the Apart Fellowship.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_deadline": "Sprint: Dec 11–13, 2026",
+    "current_details": "Weekend research hackathons open to anyone, run online and at local in-person sites. The next Sprint, <strong>Rogue AI: Early Warning & Attribution</strong>, runs Dec 11–13, 2026. Standout participants are invited to Apart Studio, the route into the Apart Fellowship.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
       "duration": "Weekend",
-      "location": "Online and in person",
-      "program_dates": "Dec 4–6, 2026"
+      "location": "Online & local sites",
+      "program_dates": "Dec 11 – 13, 2026"
     },
-    "last_content_change": "2026-11-24T01:13:49.572006+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "deadline_iso": "",
     "auto_tags": [],
-    "content_hash": "08aea96bba5bf168ca33ebc9727c3b2d58cb0ad1a6200ff607394ca6263293c5",
-    "last_analyzed": "2026-11-24T01:13:49.572006+00:00"
+    "content_hash": "1a5ea8fba95e4cb107b4751a026dfddc07e64bbe9da5a997fe92d6eb9f63f29d",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "BlueDot Impact",
     "url": "https://bluedot.org/",
     "category": "community",
     "current_status": "open",
-    "current_deadline": "Dec 6, 2026",
-    "current_details": "Free online cohort courses in AGI Strategy, Technical AI Safety, Frontier AI Governance and Biosecurity, each <strong>25–40 hours</strong>, plus in-person programs in San Francisco. Career Transition Grants of <strong>$20k–$200k</strong> fund full-time moves into AI safety or biosecurity work.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_deadline": "Dec 14, 2026 (Deep Field Fellowship); course deadlines Dec 20–27, 2026; Short Timelines Orientation Fund Dec 31, 2026; grants apply any time",
+    "current_details": "Free online cohort courses of <strong>25–40 hours</strong> each in AGI Strategy, Technical AI Safety, Frontier AI Governance and Biosecurity, plus in-person programs in San Francisco. <strong>$20K–$200K</strong> Career Transition Grants fund full-time moves into AI safety or biosecurity work.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
-      "stipend": "",
-      "duration": "25 to 40 hours",
-      "location": "San Francisco",
+      "stipend": "$20K–$200K",
+      "duration": "25–40 hours per course",
+      "location": "Online & San Francisco",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
-    "deadline_iso": "2026-12-06",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
+    "deadline_iso": "2026-12-14",
     "tags": [
       "biosecurity",
       "governance",
@@ -131,8 +131,8 @@
       "governance",
       "security"
     ],
-    "content_hash": "86af122a755ad4429ff00b4c4c48fa6f42010ed22b9a8c4b4a76c129cf6d256b",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "ba7369110cfc7480d0f27856b07ff79dbb2f3753b1fad408f2636cdc3151f4c3",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Google DeepMind: AGI Safety Short Course",
@@ -140,20 +140,20 @@
     "category": "community",
     "current_status": "open",
     "current_deadline": "",
-    "current_details": "A free, self-paced introduction to AGI safety from Google DeepMind's safety research team, with <strong>~75 minutes</strong> of short recorded talks, exercises, a slide deck and a workbook. No application is required.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "A free, self-paced introduction to AGI safety from Google DeepMind's safety research team, covering alignment problems, technical approaches and governance. Takes <strong>75 minutes</strong> of short recorded talks, plus exercises, a slide deck and a workbook. No application required.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
-      "duration": "<strong>75 minutes</strong>",
+      "duration": "75 minutes",
       "location": "",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "deadline_iso": "",
     "auto_tags": [],
-    "content_hash": "7714cbf8b3a7312d56ada977b5285978173f68d57253cea6b13d43029cc1f750",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "c0be1dda4a0c03c4ad59ffd64388b95bb53004ec5ba9739f1c6243fb2276a593",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "MATS Slack #opportunities",
@@ -162,7 +162,7 @@
     "current_status": "unknown",
     "current_deadline": null,
     "current_details": "Contract work, facilitation gigs, paper reviews, and collaboration opportunities from the MATS community.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {},
     "last_content_change": "2026-05-25T12:36:01.453976+00:00"
@@ -171,22 +171,22 @@
     "name": "NDIF — Looped Lens Challenge",
     "url": "https://ndif.us/looped-lens-challenge/",
     "category": "community",
-    "current_status": "open",
-    "current_deadline": "Not yet announced",
-    "current_details": "Open interpretability competition to build a <strong>lens</strong> that reveals what Inkling 2 Mini computes without writing it out. Entrants need a free NDIF API key, run remotely, and results appear on a public leaderboard.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_status": "closed",
+    "current_deadline": "Phase 1 closed December 4, 2026; Phase 2 winners announced December 7, 2026",
+    "current_details": "Interpretability competition to build a <strong>lens</strong> that reveals what Inkling 2 Mini computes without writing it out. Entrants need a free NDIF API key; experiments run remotely on NDIF, and results appear on a public leaderboard.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
-    "deadline_iso": "",
+    "deadline_iso": "2026-12-04",
     "structured": {
       "stipend": "",
       "duration": "",
-      "location": "Remote",
-      "program_dates": "Phase one opens November 23, 2026; closing date not yet announced"
+      "location": "",
+      "program_dates": "Phase 1 opened November 23, 2026; closed December 4, 2026 (11:59 PM AoE); winners for Phase 1 and Phase 2 announced December 7, 2026"
     },
     "auto_tags": [],
-    "content_hash": "60a76c50120cedb7dc82733bc938bd3c6a48fda4c1ad81ab5521281276cd4c19",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00",
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "be651941caacd501d5292ad2766844beef129070b01050e4c1cf90dfa6444804",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Outsider's Roadmap to AI Safety (LessWrong)",
@@ -195,7 +195,7 @@
     "current_status": "unknown",
     "current_deadline": "",
     "current_details": "A comprehensive guide published in July 2025 for professionals transitioning into AI safety research from technical backgrounds such as software engineering, physics, or data science. Covers three critical domains: <strong>interpretability research</strong> (reverse-engineering AI systems to understand their inner workings), <strong>alignment research</strong> (ensuring AI systems remain beneficial and share human values), and <strong>AI control & governance</strong> (technical policy for advanced systems). Written by someone actively making the transition, synthesizing insights from Neel Nanda's mechanistic interpretability resources, 80,000 Hours career research, and the broader alignment community, with practical advice on evolving roles (the shift from separate research engineers/scientists toward 'full-stack researchers'), required skills, and pathways for newcomers to contribute meaningfully to the field.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -212,7 +212,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "Funded <strong>4-month</strong> empirical AI safety research with an Anthropic mentor, covering scalable oversight, interpretability, model organisms, AI security and model welfare. Includes <strong>~$15K/month</strong> compute funding plus a stipend. No PhD or prior ML experience required.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "~$15K/month compute plus stipend",
@@ -238,7 +238,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Applications closed - next cohort summer 2027",
     "current_details": "Fully-funded <strong>ten-week</strong> in-person AI safety research fellowship in <strong>Cambridge, MA</strong>, with a <strong>$12.5K</strong> stipend, meals, housing for relocators and <strong>~$1.5K/week</strong> compute. Applicants must be 18+ with US work eligibility; no visa sponsorship. An Expression of Interest form is open for the summer 2027 cohort.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "$12.5K",
@@ -264,7 +264,7 @@
     "current_status": "closed",
     "current_deadline": "Closed - Winter 2027 cycle runs January 18 – March 26, 2027",
     "current_details": "ERA:AI is a <strong>10-week</strong> full-time AI safety and governance research fellowship in Cambridge, UK, with technical, governance, and technical governance tracks. Fellows receive a competitive stipend, meals, transport, visa support, research management, and a compute budget.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -290,19 +290,19 @@
     "current_status": "open",
     "current_deadline": "Dec 16, 2026",
     "current_details": "The <strong>Iliad Fellowship</strong> helps technically strong researchers pivot into mathematical and theoretical AI alignment research in London or the Bay Area. Fellows first complete a <strong>one-month</strong> Iliad Intensive, and about half receive a <strong>six-month</strong> research extension.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
-      "duration": "1 month Intensive; 6-month extension for about half of fellows",
+      "duration": "1 month Intensive, then 6-month extension for about half of fellows",
       "location": "London or Bay Area",
-      "program_dates": "Feb 1 – Apr 23, 2027"
+      "program_dates": "Fellowship Feb 1–Apr 23, 2027; Intensive Feb 1–26, 2027 (London)"
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "deadline_iso": "2026-12-16",
     "auto_tags": [],
-    "content_hash": "cfcd85464355896df8765fd39076ab27b55f4876c491eb04588c35b43ae49e1a",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "6a84f49019c780eb49b633c68fe2ba75a69cb057950ce1090fb186bc6ee35b74",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "MATS (ML Alignment Theory Scholars)",
@@ -311,7 +311,7 @@
     "current_status": "closed",
     "current_deadline": "Closed - check for next cycle",
     "current_details": "MATS is an independent research fellowship pairing researchers with top mentors in alignment, transparency, and security. Fellows complete <strong>12 weeks</strong> of research in Berkeley, CA and London, UK, with an optional <strong>6–12 month</strong> funded extension.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -340,7 +340,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "Funds high-risk, high-reward alignment research beyond interpretability, evals and control, pairing researchers with dedicated engineering teams that need as little as <strong>one hour per week</strong> of their time. Open to alignment researchers and technical experts from other fields via an application form.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -361,7 +361,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Applications closed for the 18 Jan – 30 Apr 2027 cohort; expression of interest open",
     "current_details": "A <strong>15-week</strong> full-time, in-person AI safety research fellowship at LISA in London, with weekly 1-on-1 mentorship and research management. Fellows receive a <strong>£15K–£18K</strong> stipend plus travel, compute, and <strong>£1,800/month</strong> housing for non-London fellows. Open to anyone <strong>18+</strong>.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "£15K-18K",
@@ -382,7 +382,7 @@
     "current_status": "open",
     "current_deadline": "Not yet announced",
     "current_details": "Paid-free research fellowship: a <strong>10-week</strong> in-person program at the University of Chicago where fellows own replication projects from scoping through write-up. The page's banner says remote fellowship applications are open.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -401,9 +401,9 @@
     "url": "https://sparai.org/",
     "category": "fellowships",
     "current_status": "expression_of_interest",
-    "current_deadline": "Mentor/organization applications close November 30, 2026",
-    "current_details": "SPAR is a <strong>three-month</strong> remote fellowship pairing students and professionals with experienced mentors on AI safety, policy, and fieldbuilding projects. Fellows commit <strong>5–40 hours/week</strong>, present at a virtual Demo Day with <strong>$7,000</strong> in prizes last year, and any experience level is welcome.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_deadline": "Express interest for Spring 2027 round (mentor applications closed November 30, 2026)",
+    "current_details": "SPAR is a <strong>three-month</strong> remote fellowship pairing students and professionals with mentors on AI safety, policy, and fieldbuilding projects. Fellows commit <strong>5–40 hours/week</strong>, any experience level is welcome, and last year's Demo Day awarded <strong>$7,000</strong> in prizes.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -411,11 +411,11 @@
       "location": "Remote",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
-    "deadline_iso": "2026-11-30",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
+    "deadline_iso": "",
     "auto_tags": [],
-    "content_hash": "34c8c197188a0b0099f37bbd3cc22ebd977580989995ccc0cf70749f15ac0307",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "e59df7b6335c5553bb9f498a2348dc2f2d1d4ebdcee02748dddc71a77c0f9d0c",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Foresight Institute AI Nodes",
@@ -424,7 +424,7 @@
     "current_status": "closed",
     "current_deadline": "October 31, 2026, 23:59 PDT",
     "current_details": "Foresight Institute's AI for Science & Safety Nodes RFP funds AI projects across three calls: local compute, coordination and accountability, and AI-first science. Typical <strong>$30K–$100K</strong> grants include office space at <strong>San Francisco</strong> and <strong>Berlin</strong> hubs plus private compute, with in-person participation prioritized.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "$30K-$100K",
@@ -449,8 +449,8 @@
     "category": "grants",
     "current_status": "open",
     "current_deadline": "Rolling",
-    "current_details": "Manifund's AI Safety Regranting gives independent regrantors <strong>$100K–$350K</strong> budgets to fund AI safety projects, including individuals, unregistered projects and, pending diligence, for-profits. Grants can be made <strong>within days</strong>, and donors can contribute to regrantor budgets.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "Manifund's AI Safety Regranting gives independent regrantors <strong>$100K–$350K</strong> budgets to fund AI safety projects, including individuals, unregistered projects, and, pending due diligence, for-profits. Grants can be made <strong>within days</strong>, and donors can contribute to regrantor budgets.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -458,11 +458,11 @@
       "location": "",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "deadline_iso": "",
     "auto_tags": [],
-    "content_hash": "fd8794357e06777ef0c84a4f863b6dc9691a7418478d7d01b3aedc914bb10f99",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "b6fe43a8268e1c9d9196715523a68d422cf6c68968514050f033beec5cbf2b40",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Meridian Cambridge — Research Accelerator Week",
@@ -471,7 +471,7 @@
     "current_status": "closed",
     "current_deadline": "April 12, 2026 (extended)",
     "current_details": "Research Accelerator Week is a <strong>6-day</strong> in-person intensive in <strong>Cambridge, UK</strong> that helps technical AI safety researchers turn ideas into funded proposals with Coefficient Giving. Participants meet <strong>30+</strong> researchers and leave with a finished grant proposal. Travel, visas, accommodation and meals are covered.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -489,10 +489,10 @@
     "name": "Schmidt Sciences — Trustworthy AI RFP",
     "url": "https://www.schmidtsciences.org/opportunities/",
     "category": "grants",
-    "current_status": "closed",
-    "current_deadline": "Closed - check for next cycle",
-    "current_details": "Schmidt Sciences' funding page, which lists open calls across AI & Advanced Computing, Astrophysics, Biosciences and Climate Science. No open calls are listed right now, and the foundation does not accept unsolicited proposals. Subscribe to its updates to hear about new calls.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_status": "open",
+    "current_deadline": "Not yet announced",
+    "current_details": "Schmidt Sciences' funding page lists an open Announcement of Opportunity for CarbonSAT, a climate program for a Tropical Carbon Observatory. The page shows an Apply button but gives no stipend, duration, location, or closing date.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -500,11 +500,11 @@
       "location": "",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-24T01:13:49.572006+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "deadline_iso": "",
     "auto_tags": [],
-    "content_hash": "c0ea84f838e7dc7dee424fc1c32c096b68b13ef7719ce738c21d0372f4593941",
-    "last_analyzed": "2026-11-24T01:13:49.572006+00:00"
+    "content_hash": "07007c1a7d3ee367b0178bb702129b1b51db8618b01c64c9d133476fb5846348",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Schmidt Sciences — Scaling AI Safety for a Multi-Agent World",
@@ -513,7 +513,7 @@
     "current_status": "closed",
     "current_deadline": "August 9, 2026 11:59 PM AoE",
     "current_details": "Joint funding call from Schmidt Sciences, Google DeepMind, ARIA and others for foundational research on safety in multi-agent AI ecosystems. <strong>Tier 1 up to $300K</strong> and <strong>Tier 2 $300K–$1M</strong> over <strong>1–2 years</strong>. Decisions expected Autumn 2026.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": true,
     "structured": {
       "stipend": "",
@@ -534,7 +534,7 @@
     "current_status": "closed",
     "current_deadline": "Closed - check for next cycle",
     "current_details": "SFF organizes grant evaluation for organizations working on the long-term survival and flourishing of sentient life, through its S-Process, Speculation Grants and Matching Pledges. The 2026 Main Round totals <strong>$63.64MM</strong>, and a <strong>$5–20MM</strong> ISPA Inspection Prize is offered for frontier AI lab inspections.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -560,7 +560,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Rolling",
     "current_details": "Incubator that helps exceptional founders launch AI safety and resilience organizations, matching them with funders and domain experts. Its Funding Networks for investors and grantmakers require <strong>$50K+</strong> a year and run <strong>2–4 rounds</strong> annually, with <strong>2–10 hours</strong> per round.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -581,7 +581,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Rolling",
     "current_details": "Halcyon Futures is a grant-maker, incubator and investment firm backing founders in <strong>AI safety</strong>, cybersecurity and biosecurity. It combines <strong>grants</strong>, incubation support and venture funding. Prospective founders can contact the team directly at hello@halcyonfutures.org.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -602,7 +602,7 @@
     "current_status": "unknown",
     "current_deadline": "",
     "current_details": "ImpactOps is an operations consultancy giving hands-on support to high-impact organizations. It offers <strong>six</strong> services: finance, recruitment, entity setup, due diligence, ops audits and systems implementation.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -623,7 +623,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Rolling",
     "current_details": "Fiscal sponsorship and end-to-end operations for high-impact initiatives, including tax-exempt grant receipt, accounting, US/UK or Employer-of-Record hiring, visa support, recruitment, fundraising coordination and event planning. Fees are typically around <strong>14%</strong> of project costs. Currently accepting expressions of interest for new projects.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -644,7 +644,7 @@
     "current_status": "closed",
     "current_deadline": "Closed - check for next cycle",
     "current_details": "Seldon Lab is an accelerator and venture studio backing founders building <strong>AI security</strong> and existential-safety technologies for world-scale AGI deployment. It offers capital, mentorship, and research collaboration. The most recent cohort's Demo Day was April 20, 2026.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -670,7 +670,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "WorkStream provides operations support for small and mid-sized nonprofits, including workflow optimization, fractional COO leadership, technology implementation, and fiscal sponsorship. Its <strong>six-month</strong> Operations Accelerator serves teams of <strong>4-20 staff</strong>, alongside a <strong>10-indicator</strong> GRIP growth-readiness assessment.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": true,
     "structured": {
       "stipend": "",
@@ -690,8 +690,8 @@
     "category": "jobs",
     "current_status": "open",
     "current_deadline": "Updated continuously",
-    "current_details": "Handpicked job board for high-impact careers, with a focus on <strong>AI safety</strong>, AI policy and global catastrophic risk. Filter roles by <strong>annualised USD salary</strong>, location and role type, and set up <strong>daily</strong> alerts for new listings.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "A handpicked job board for high-impact careers, including roles in <strong>AI safety</strong> and related fields. Filter listings by <strong>annualised USD salary</strong>, location and role type, and get <strong>daily</strong> email alerts for new roles.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -699,11 +699,11 @@
       "location": "",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "deadline_iso": "",
     "auto_tags": [],
-    "content_hash": "2910d9038f2fae3bf2851f5ea12387daf14a9c0f09a2f18689e1dfbf4a9f6077",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "faebf245da2020781294c73f619a5f409cf208efb8ec0c3d899de963f8a0b961",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "AISafety.com Jobs",
@@ -711,20 +711,20 @@
     "category": "jobs",
     "current_status": "open",
     "current_deadline": "Updated continuously",
-    "current_details": "Continuously updated AI safety job board listing <strong>600</strong> open roles across research, policy, engineering, operations and communications. Listed salaries range from about <strong>$45,000</strong> to <strong>$384,000</strong>, and many roles are remote.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "Continuously updated AI safety job board listing <strong>517</strong> open roles across research, policy, engineering, operations and communications. Visible salaries run from a <strong>$1,200</strong>-per-week internship to <strong>$400,000</strong>, and many roles are remote.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
       "duration": "",
-      "location": "Remote and multiple locations",
+      "location": "",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "deadline_iso": "",
     "auto_tags": [],
-    "content_hash": "590c96b89490a4c9c0a3c4ccb0c8889782975e54f09ae4fd63979c0ef7b46dd4",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "6b82328f84990f8fec37dc1878a3ccad8db0efe3c5a03259ecb96c6987479413",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Center for AI Safety (CAIS)",
@@ -733,7 +733,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Updated continuously",
     "current_details": "The Center for AI Safety is a non-profit reducing societal-scale risks from AI through research, field-building and advocacy. No specific roles are currently listed, but interested candidates can email hiring@safe.ai or submit a collaboration form. <strong>No technical background required</strong>, according to the page.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -754,7 +754,7 @@
     "current_status": "unknown",
     "current_deadline": "Rolling",
     "current_details": "FAR.AI's careers page invites applicants to help build trustworthy and secure AI across research, global AI events, and field-building programs. This page lists no specific roles, deadlines, salaries, or locations.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -775,7 +775,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "Account signup form for the MATS Alumni Hiring Database, which connects <strong>MATS alumni</strong> with organizations hiring in AI safety. Registration requires only a full name, email, and agreement to the MATS Privacy Policy. Exclusively for MATS program alumni.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -796,7 +796,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Rolling",
     "current_details": "MATS, an AI safety research mentorship program, is actively hiring across several roles tied to reducing risks from unaligned AI. No specific openings are currently listed; submit a general <strong>Expression of Interest</strong> form to be considered as positions arise.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -817,7 +817,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "Research role building open-source tools (Inspect AI, Petri, Scout) to evaluate AI models, run alignment audits, and investigate agent transcripts. <strong>$175K–$325K</strong> salary with benefits; based in <strong>Boston</strong>, hybrid or in-person preferred, remote possible.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -836,21 +836,21 @@
     "url": "https://www.projectmycelium.ai/careers/research-scientist-engineer",
     "category": "jobs",
     "current_status": "open",
-    "current_deadline": "Tuesday, December 1, 2026 (EOD AOE), rolling review",
+    "current_deadline": "Rolling",
     "current_details": "Full-time ML research role at Mycelium on <strong>robust moral values</strong> in AI, focused on animal welfare and neglected moral patients, including benchmarks, evals and empirical research. Salary <strong>$130K–$225K</strong> (senior <strong>$225K–$320K</strong>); Bay Area hybrid, <strong>3-5 days/week</strong> in office.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
-    "deadline_iso": "2026-12-01",
+    "deadline_iso": "",
     "structured": {
       "stipend": "",
       "duration": "",
-      "location": "Bay Area (hybrid, 3-5 days/week in office; remote possible for exceptional candidates)",
-      "program_dates": "Start ASAP (ideally by Jan 2027)"
+      "location": "Bay Area (hybrid; remote considered for exceptional candidates)",
+      "program_dates": "Start January 2027"
     },
     "auto_tags": [],
-    "content_hash": "41dafefb95480db274006dfcf2ee129816c57d066b5995dfef971e21a8c8889c",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00",
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "29cacf41ad6db4d703f3f7e730b8b36ed9785d6b12256ddb14f2eddd62ab1a16",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "What AI Safety Orgs Want in a Hire",
@@ -858,8 +858,8 @@
     "category": "jobs",
     "current_status": "unknown",
     "current_deadline": "",
-    "current_details": "Survey of <strong>38</strong> AI safety organisation leaders on hiring needs, published by 80,000 Hours. Finds <strong>1–3 years</strong> of relevant experience often suffices outside technical research, and recommends BlueDot, Talos, MATS, GovAI, ERA:AI and Pivotal fellowships. Links to <strong>300+</strong> AI safety roles on its job board.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "Survey of <strong>38</strong> AI safety organisation leaders on hiring needs, published by 80,000 Hours. Finds <strong>1–3 years</strong> of relevant experience often suffices outside technical research, and recommends several upskilling fellowships. Links to <strong>300+</strong> AI safety roles on its job board.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -867,11 +867,11 @@
       "location": "",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "deadline_iso": "",
     "auto_tags": [],
-    "content_hash": "8bc43602c35fa17335c92e3ed3c2439b219d6c991064ef7c4f1a01d3f23a500d",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "29fb64c28020c9ce6b3ca3fb814fe458df4ce51acc38e2c3345256ad786a4c8a",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Apollo Research",
@@ -880,7 +880,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "Apollo Research hires across technical research, engineering, governance and operations on AI scheming, deception and loss-of-control risks. Most staff work in <strong>London or San Francisco</strong> with regular in-office days. <strong>Visa sponsorship</strong> offered; <strong>no internships</strong>.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -890,14 +890,9 @@
     },
     "last_content_change": "2026-11-30T22:11:06.822482+00:00",
     "deadline_iso": "",
-    "tags": [
-      "governance"
-    ],
-    "auto_tags": [
-      "governance"
-    ],
-    "content_hash": "047931e77e8726155a9be7f587f104cad238599ffedff9ba83a4be9ed7175a1a",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "auto_tags": [],
+    "content_hash": "9e85c1f0f4a1761c97768647041f52d10b9f74dfd442cd997a4bed649ccda847",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Beneficial AI Foundation",
@@ -906,7 +901,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "The Beneficial AI Foundation is hiring remote researchers for two open roles: <strong>AI Safety Research Scientist</strong> at <strong>$35–$75/hour</strong> and <strong>Research Engineer</strong> at <strong>$30–$70/hour</strong>. Both roles are remote from anywhere.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "$35–$75/hour (Research Scientist); $30–$70/hour (Research Engineer)",
@@ -927,7 +922,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Rolling — no application deadline",
     "current_details": "Research non-profit studying how to navigate rapid AI progress and the transition to superintelligent AI. Accepting <strong>expressions of interest</strong> and Founders Fellowship applications with no deadline. Based in <strong>Oxford or Berkeley</strong> (remote negotiable), with <strong>33 days</strong> leave and a <strong>£5k/yr</strong> development budget.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -947,8 +942,8 @@
     "category": "jobs",
     "current_status": "open",
     "current_deadline": "Rolling",
-    "current_details": "Goodfire is an AI interpretability startup hiring agentic, mission-driven people across LLM and life sciences products. All roles are <strong>full-time</strong> and <strong>in person five days a week</strong> at its <strong>San Francisco (Telegraph Hill)</strong> office.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "Goodfire is an AI interpretability startup hiring across AI research and engineering, general, GTM, people, and fellowship roles. All roles are <strong>full-time</strong> and <strong>in person five days a week</strong> at its <strong>San Francisco (Telegraph Hill)</strong> office.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -956,11 +951,11 @@
       "location": "San Francisco (Telegraph Hill)",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-24T01:13:49.572006+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "deadline_iso": "",
     "auto_tags": [],
-    "content_hash": "e184f74521436045dd16de8af02fe965196565eab1518f90087a698d9b649c02",
-    "last_analyzed": "2026-11-24T01:13:49.572006+00:00"
+    "content_hash": "0e5fca82162bbf9457c35ef61e7badd06f2675341a7813079ee9763ab0c653cd",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Gray Swan AI",
@@ -968,16 +963,16 @@
     "category": "jobs",
     "current_status": "open",
     "current_deadline": "Rolling",
-    "current_details": "Gray Swan AI is an AI security company hiring <strong>Software Engineers</strong> on a rolling basis. Benefits include <strong>28 days</strong> off, a 401(k) with up to <strong>4%</strong> matching, visa sponsorship, and <strong>100% paid</strong> parental leave with up to <strong>14 weeks</strong> of birthing leave.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "Gray Swan AI is an AI security company hiring <strong>Software Engineers</strong> in Pittsburgh. Benefits include <strong>28 days</strong> off, a 401(k) with up to <strong>4%</strong> matching, visa sponsorship, and <strong>100% paid</strong> parental leave with up to <strong>14 weeks</strong> birthing leave.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
       "duration": "",
-      "location": "Pittsburgh office; flexible work arrangements",
+      "location": "Pittsburgh",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-24T01:13:49.572006+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "deadline_iso": "",
     "tags": [
       "security"
@@ -985,8 +980,8 @@
     "auto_tags": [
       "security"
     ],
-    "content_hash": "ff584bec2873d96a2707421a176677dff0cb140fd39b72c3025256d0781acd19",
-    "last_analyzed": "2026-11-24T01:13:49.572006+00:00"
+    "content_hash": "141798bee159144267d6e188f0e843670eb87caffc914e4daba9fd5af88464a8",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "LawZero",
@@ -995,7 +990,7 @@
     "current_status": "open",
     "current_deadline": "Not yet announced",
     "current_details": "LawZero is a Montreal-based non-profit hiring for <strong>13</strong> roles across research, engineering, legal, partnerships and operations in <strong>Montreal</strong> and <strong>Berlin</strong>. A 2027 internship expression of interest and a talent community sign-up are also listed.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -1016,24 +1011,19 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "METR is a nonprofit researching frontier AI agents and loss-of-control risk, hiring across research, policy, and operations. Roles are <strong>on-site</strong> in <strong>Berkeley</strong> or <strong>Washington, D.C.</strong>, with salaries from <strong>$131K</strong> to <strong>$687K</strong>. A General Expression of Interest is also available.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
       "duration": "",
-      "location": "Berkeley & Washington, D.C.",
+      "location": "Berkeley, CA & Washington, D.C.",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "deadline_iso": "",
-    "auto_tags": [
-      "governance"
-    ],
-    "content_hash": "16d4b5e3a351e1eef4e599dfb418bfbb453fd2c3528ba2449d667ad3c67d577f",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00",
-    "tags": [
-      "governance"
-    ]
+    "auto_tags": [],
+    "content_hash": "4d2bb6fa1f17431ada33cb61dbbed6da97d483aba073ae6d19d67138562fe0ac",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "MIRI TGT Research Fellowship",
@@ -1042,7 +1032,7 @@
     "current_status": "closed",
     "current_deadline": "Closed - check for next cycle",
     "current_details": "Remote-first AI governance fellowship from MIRI's Technical Governance Team, pairing fellows with scoped projects on technical and political AI governance, such as chip monitoring and verification. Offers a <strong>$1,200/week</strong> stipend over <strong>8 weeks</strong> at <strong>40 hrs/week</strong>, with a Berkeley kickoff week. No visa sponsorship.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "$1,200/week ($9,600 total)",
@@ -1068,7 +1058,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "Nonprofit AI safety research organization hiring three on-site roles in <strong>Berkeley</strong>: two technical researcher positions at <strong>$350K–$850K</strong> and an IT systems administrator at <strong>$250K–$300K</strong>.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -1089,7 +1079,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Rolling",
     "current_details": "SAIF (Safe AI Forum) fosters international collaboration on AI safety, convening researchers and policymakers. There are no open roles currently, but the team invites expressions of interest via its contact form, including from candidates whose skills don't match a current opening.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -1110,7 +1100,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "Simplex is an AI safety research organization using computational mechanics and interpretability to build a science of intelligence, studying belief state geometry, in-context learning, and factored world models in transformers. It is hiring <strong>Research Scientists</strong> in the <strong>Bay Area</strong> and <strong>London</strong>.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -1131,7 +1121,7 @@
     "current_status": "unknown",
     "current_deadline": "Rolling",
     "current_details": "Transluce is an independent nonprofit research lab focused on public understanding and oversight of AI, including the Docent agent-analysis platform, incident investigations, and independent evaluations. Open roles are listed on a separate Careers page, with no deadlines or pay shown on this site.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -1152,7 +1142,7 @@
     "current_status": "open",
     "current_deadline": "TBD",
     "current_details": "An Airtable directory of <strong>12</strong> US policy master's programs in national security, international affairs and public policy, mostly based in <strong>Washington, DC</strong>. Includes RAND's <strong>9-month</strong> National Security Policy and Technology Policy degrees. Each entry lists tuition, duration and admissions details.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -1172,8 +1162,8 @@
     "category": "phd",
     "current_status": "open",
     "current_deadline": "Updated continuously",
-    "current_details": "Directory of <strong>52</strong> AI safety funders, including grant programs, pooled funds, regranting platforms and philanthropic advisors. Grant sizes range from <strong>$5K</strong> micro-grants to <strong>$200M</strong> large-scale philanthropy; many are rolling, while several are closed or invite-only.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "Directory of <strong>55</strong> AI safety funders, including grant programs, pooled funds, regranting platforms and philanthropic advisors. Grant sizes range from <strong>$1K</strong> micro-grants to <strong>$200M</strong> large-scale philanthropy; many are rolling, while several are closed or invite-only.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -1181,11 +1171,11 @@
       "location": "",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "deadline_iso": "",
     "auto_tags": [],
-    "content_hash": "c0bdc69e6ee26379ae876dd1ac2af24ea8f084b59136affaf9db73193cf0dab7",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "0258b9a3d3ac8d55f1824f946138201385c1079f2ad1d96feb8ea65ef84ec0a6",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Cooperative AI PhD Fellowship",
@@ -1194,7 +1184,7 @@
     "current_status": "closed",
     "current_deadline": "Closed - check for next cycle",
     "current_details": "Fellowship supporting PhD students and early-career researchers in cooperative AI and multi-agent coordination, with annual conference, compute, wellbeing and productivity budgets plus CAIF event travel. <strong>CAIF Scholars</strong> receive up to <strong>$40K/year</strong> for up to <strong>3 years</strong>.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "Up to $40K/year (CAIF Scholars top-up)",
@@ -1215,7 +1205,7 @@
     "current_status": "closed",
     "current_deadline": "October 1, 2025 (closed)",
     "current_details": "A full-time <strong>3-month</strong> in-person research fellowship in Cape Town, South Africa, focused on cooperative AI safety, including multi-agent safety, AI for human cooperation, and gradual disempowerment. Fellows receive a <strong>$3,000/month</strong> stipend, flights, housing, and mentorship from Google DeepMind, Oxford, and MIT researchers.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "$3,000/month",
@@ -1236,7 +1226,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Rolling",
     "current_details": "Directory of AI researchers committed to AI existential safety, including <strong>dozens</strong> of faculty and <strong>125+</strong> researchers open to advising students. Use it to find a mentor for FLI's Vitalik Buterin PhD and postdoctoral fellowships. Professors and researchers can apply for membership for funding and travel support.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -1257,7 +1247,7 @@
     "current_status": "closed",
     "current_deadline": "Closed - check for next cycle",
     "current_details": "AI2050 is a <strong>Schmidt Sciences</strong> philanthropic initiative supporting researchers worldwide on hard AI problems critical for society to benefit from AI by 2050. Early Career and Senior Fellows join an interdisciplinary community. No open application window is listed.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -1278,7 +1268,7 @@
     "current_status": "upcoming",
     "current_deadline": "Rolling",
     "current_details": "Bipartisan AI policy nonprofit in <strong>Washington, DC</strong> advocating a proactive framework that protects Americans while preserving U.S. competitiveness. Roles are posted as they arise; non-employee referral bonuses are <strong>$3,000</strong> (Director/VP) or <strong>$1,500</strong> (other roles).",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -1304,7 +1294,7 @@
     "current_status": "closed",
     "current_deadline": "Closed - check for next cycle",
     "current_details": "Horizon's part-time, remote <strong>9-month</strong> program helps early-career and mid-career or senior professionals launch careers in AI policy through mentorship, application coaching, training modules, and a peer Slack community. Time commitment is up to <strong>5 hours per week</strong>, and participants can request up to <strong>$100,000</strong> in flexible funding.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -1330,7 +1320,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "The Joseph S. Nye, Jr. National Security Internship places interns with CNAS research programs, communications, or Development, supporting policy research, publications, and events. Positions are <strong>full-time (40 hrs/week)</strong> for <strong>six months</strong> in <strong>Washington, DC</strong>, with a <strong>$1,900/month</strong> stipend plus <strong>$75/month</strong> transportation.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "$1,900/month plus $75/month transportation",
@@ -1351,7 +1341,7 @@
     "current_status": "upcoming",
     "current_deadline": "Not yet announced",
     "current_details": "CSET's <strong>10-week</strong> summer internship at Georgetown in Washington, DC, offers research on AI, cybersecurity, the AI workforce, and biotechnology with senior analysts. Designed for HBCU and Minority-Serving Institution students, it is <strong>cost-free</strong>, with a competitive hourly wage, living stipends, and paid housing and travel.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -1372,7 +1362,7 @@
     "current_status": "closed",
     "current_deadline": "Closed - check for next cycle",
     "current_details": "A <strong>three-month</strong> AI governance fellowship in London, offered on Research or Applied tracks, with an independent project, expert Q&As and seminars. Runs <strong>7 June – 27 August 2027</strong>. Open to applicants worldwide, from early-career to experienced professionals.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -1398,7 +1388,7 @@
     "current_status": "closed",
     "current_deadline": "Closed - check for next cycle",
     "current_details": "Fully-funded policy fellowship placing fellows at Washington, DC host offices, including federal agencies, congressional offices, national labs, and think tanks, working on AI, biotech, and emerging tech policy. <strong>$78K-$190K+</strong> salary plus <strong>$17K</strong> benefits stipend; <strong>1-year</strong> renewable terms (<strong>6 months</strong> for junior think tank fellows). US work authorization required.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "$78K-$190K+ salary plus $17K benefits stipend",
@@ -1422,26 +1412,26 @@
     "url": "https://www.iaps.ai/fellowship",
     "category": "policy-internships",
     "current_status": "closed",
-    "current_deadline": "Closed - applications for Spring 2027 closed September 27, 2026",
-    "current_details": "The IAPS AI Policy Fellowship is a <strong>fully funded three-month</strong> program in Research and Applied tracks for people from varied backgrounds. Stipends are <strong>$18K</strong> for Fellows and <strong>$24K</strong> for Senior Fellows, with an extra <strong>$3K</strong> on the D.C. or London track. Locations are D.C., London, or remote.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_deadline": "Closed - check for next cycle",
+    "current_details": "The IAPS AI Policy Fellowship is a <strong>fully funded three-month</strong> program in research or applied AI policy work for people from varied backgrounds. Stipends are <strong>$18K</strong> for Fellows and <strong>$24K</strong> for Senior Fellows, plus <strong>$3K</strong> on the D.C. or London track. Locations: D.C., London, or remote.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
-      "stipend": "$18K (Fellows) / $24K (Senior Fellows), +$3K on D.C. or London track",
+      "stipend": "$18K (Fellows) / $24K (Senior Fellows); +$3K on D.C. or London track",
       "duration": "3 months",
       "location": "D.C., London & Remote",
       "program_dates": "February 22 – May 14, 2027"
     },
-    "last_content_change": "2026-11-24T01:13:49.572006+00:00",
-    "deadline_iso": "2026-09-27",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
+    "deadline_iso": "",
     "tags": [
       "governance"
     ],
     "auto_tags": [
       "governance"
     ],
-    "content_hash": "8ed9803ad3536020f2342f3bed91307972403ea5f8b8a1bd2742278317982125",
-    "last_analyzed": "2026-11-24T01:13:49.572006+00:00"
+    "content_hash": "bafa3bce632677a0b5e9f8ae29adb440923a883b3ed96cde901dc186fcc6d224",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Longitude DC Intensive",
@@ -1450,7 +1440,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Closed - October 2026 cohort; express interest for next cohort",
     "current_details": "Fully funded <strong>eight-day</strong> AI policy program in Washington, DC for technical AI safety professionals exploring policy careers. <strong>15 participants</strong> per cohort; housing, meals and US travel covered. Requires an undergraduate degree and US citizenship or US-based residence.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -1476,7 +1466,7 @@
     "current_status": "open",
     "current_deadline": "Updated continuously",
     "current_details": "RAND's Center on AI, Security, and Technology offers <strong>full- and part-time</strong> staff roles in the U.S. and Europe, plus <strong>18-month</strong> M.Phil. and <strong>3-5 year</strong> Pardee Ph.D. programs with on-the-job training, and <strong>9-month</strong> master's options. Locations include the U.S., U.K., Belgium, and the Netherlands.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -1501,20 +1491,20 @@
     "category": "policy-internships",
     "current_status": "closed",
     "current_deadline": "Nov. 22, 2026",
-    "current_details": "A <strong>one-year</strong> AI journalism fellowship for journalists and subject-matter experts, combining a <strong>three-month</strong> remote training course, a weeklong summit, and a <strong>nine-month</strong> newsroom placement. Fellows earn <strong>$75K–$120K</strong>; Senior Fellows (<strong>7+ years</strong> experience) earn <strong>$115K–$135K</strong>. Requires right to work in the U.S., U.K., or Hong Kong.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "The <strong>one-year</strong> Tarbell Fellowship trains journalists and subject-matter experts to cover AI, combining a <strong>three-month</strong> remote course, a weeklong summit and a <strong>nine-month</strong> newsroom placement. Fellows earn <strong>$75K–$120K</strong>; Senior Fellows (<strong>7+ years</strong> experience) earn <strong>$115K–$135K</strong>. Right to work in the U.S., U.K., or Hong Kong is generally required.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
-      "stipend": "$75K-$120K (Senior Fellows $115K-$135K)",
-      "duration": "1 year (3-month training + 9-month placement)",
-      "location": "U.S., U.K., and Hong Kong partner newsrooms",
+      "stipend": "$75K–$120K (Senior Fellows $115K–$135K)",
+      "duration": "12 months (3-month training plus 9-month placement)",
+      "location": "U.S., U.K. & Hong Kong partner newsrooms (Hong Kong, London, Los Angeles, New York, San Francisco, Seattle, Washington D.C.)",
       "program_dates": "June 2027 – May 2028"
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "deadline_iso": "2026-11-22",
     "auto_tags": [],
-    "content_hash": "f4b1f96143135e258805f089ba7afebc74b24280a2867b6c94f98a4e2028edff",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "c70a062b41f78fbf4066b3604c229f9af8f75c7baca4a999942f97fc3ab5d969",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Andon Labs",
@@ -1522,20 +1512,20 @@
     "category": "jobs",
     "current_status": "open",
     "current_deadline": "Rolling",
-    "current_details": "Andon Labs is hiring research scientists, engineers, design engineers, and operations staff to build Safe Autonomous Organizations and AI safety evals. Research and engineering roles offer <strong>$120K–$230K</strong> salary plus <strong>$300K–$900K</strong> equity; operations roles offer <strong>$100K–$160K</strong> salary plus <strong>$200K–$600K</strong> equity. Based in San Francisco, in-person only.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "Andon Labs is hiring for five San Francisco roles in AI safety research, SAO scaling, design engineering, and operations. Research and engineering roles offer <strong>$120K–$230K</strong> salary plus <strong>$300K–$900K</strong> equity; operations offers <strong>$100K–$160K</strong> plus <strong>$200K–$600K</strong> equity.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
-      "stipend": "$120K–$230K salary + $300K–$900K equity (research/engineering); $100K–$160K salary + $200K–$600K equity (operations)",
+      "stipend": "$100K–$230K salary plus equity",
       "duration": "",
-      "location": "San Francisco (in-person only)",
+      "location": "San Francisco",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "deadline_iso": "",
     "auto_tags": [],
-    "content_hash": "9471794a799cf3442a5b3764461d5c11063f13bb07f33414fa2dec0dbfad7f2c",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "ae192c53a51553faeffd1facf3294b848fda98c7f31c95a20f4af9e06ba371da",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "ARC Visiting Researcher",
@@ -1544,7 +1534,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "The Alignment Research Center is hiring <strong>visiting researchers</strong> year-round, typically for <strong>10 weeks</strong> (duration flexible). Strong theoretical background in math, physics or computer science preferred; empirical ML is a plus. Expressions of interest are also accepted for automation engineers.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -1565,7 +1555,7 @@
     "current_status": "closed",
     "current_deadline": "Closed - check for next cycle",
     "current_details": "Research internship at UC Berkeley's Center for Human-Compatible AI for people with ML, CS or maths backgrounds moving into human-compatible AI. Mentor-supervised projects typically yield first-author workshop papers. Runs <strong>12–16 weeks</strong> paying <strong>$5,000/month</strong> in person or <strong>$3,500/month</strong> remote; international applicants accepted.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "$5,000/month in person; $3,500/month remote",
@@ -1586,7 +1576,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "CLR's hub for s-risk research. The Research Affiliates Program offers <strong>funding</strong>, affiliation and a research community for your own direction, alongside always-open CLR Fund grants and career coaching. The <strong>eight-week</strong> paid Summer Research Fellowship in <strong>London</strong> is currently closed.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": true,
     "structured": {
       "stipend": "",
@@ -1607,7 +1597,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Closed Sep 26, 2026",
     "current_details": "Constellation's flagship <strong>5-month</strong>, fully funded, in-person fellowship in Berkeley, pairing emerging talent with senior mentors in Empirical Research and Strategy & Governance. Fellows receive an <strong>$8,400/month</strong> stipend. No prior AI safety experience required.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "$8,400/month",
@@ -1633,7 +1623,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "Paid, in-person internships for Bachelor's, Master's and PhD students working alongside researchers at Google DeepMind, Google Research and other Google AI teams. Placements run <strong>12–24 weeks</strong> at <strong>five days per week</strong> in a Google office. Applicants must be enrolled in a degree program.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -1654,7 +1644,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Closed - check for next cycle",
     "current_details": "LASR Labs is a technical AI safety research programme where teams work in person in London with an experienced supervisor to produce a publication. Runs <strong>13 weeks</strong> full-time at <strong>£5,000 a month</strong>.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "£5,000 a month",
@@ -1675,7 +1665,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "OpenAI's early-career hub offers internships, a research residency, and full-time roles in research, applied engineering, and product. Designed for <strong>0–3 years</strong> of experience, including recent graduates and self-taught learners. An Emerging Talent Community offers networking and virtual Q&As.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -1696,7 +1686,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "Tilde Research is a mechanistic interpretability lab hiring for <strong>6</strong> technical roles: ML Engineer, ML Researcher, and Hardware/Kernel Engineer, each as <strong>full-time</strong> or <strong>internship</strong> positions. Apply or inquire via join@tilderesearch.com.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": true,
     "structured": {
       "stipend": "",
@@ -1716,8 +1706,8 @@
     "category": "grants",
     "current_status": "open",
     "current_deadline": "TBD",
-    "current_details": "Project Tailwind is Coefficient Giving's call for founders to launch ambitious AI safety initiatives. It invites proposals that tackle critical, unsolved problems in AI safety, or founders' own ideas.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "Project Tailwind is Coefficient Giving's call for founders to launch <strong>ambitious</strong> AI safety initiatives addressing critical, unsolved problems or founders' own ideas. The page lists no <strong>stipend</strong>, duration, location, or application window.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "structured": {
       "stipend": "",
@@ -1725,11 +1715,11 @@
       "location": "",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-24T01:13:49.572006+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "deadline_iso": "",
     "auto_tags": [],
-    "content_hash": "91d5149b6e3d55c019046a94ae6ecc47eb684cf23992e538cee450e2c2963138",
-    "last_analyzed": "2026-11-24T01:13:49.572006+00:00"
+    "content_hash": "e9f0de80ba679c96ecf3cb5e6fe47e08d68a8c7f4af9c1e338f52f24279d3634",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Thinking Machines Lab — Safety Research Grants",
@@ -1738,7 +1728,7 @@
     "current_status": "open",
     "current_deadline": "Not yet announced",
     "current_details": "Thinking Machines Lab offers <strong>up to $50,000</strong> in Tinker compute credits for safety research on open-weight models. Suggested directions include defensive uplift, hazardous-data classifiers, tamper-resistant safeguards, emergent misalignment, reward hacking, and worst-case risk forecasting.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -1759,7 +1749,7 @@
     "current_status": "closed",
     "current_deadline": "Closed as of September 16, 2026",
     "current_details": "IFP's Launch Sequence RFP sought short (<strong>200–400 word</strong>) pitches for projects that accelerate science, strengthen security, or adapt institutions for advanced AI. Published authors received a <strong>$10,000</strong> honorarium plus project-planning and funder support.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "2026-09-16",
     "structured": {
@@ -1780,7 +1770,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Rolling",
     "current_details": "Paradigm 3's research fund supports external work measuring and forecasting AI capabilities and impacts, including AI externalities, benchmark gains, centaur evals, guardian-angel models, and recursive self-improvement. Pitch proposals to hi@paradigm3.org.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -1801,7 +1791,7 @@
     "current_status": "closed",
     "current_deadline": "July 13, 2026",
     "current_details": "The inaugural grantmaking.ai round offers <strong>$1M</strong> for work reducing AI x-risk, with <strong>$5k–$50k</strong> per applicant. One form creates a public project page and funding ask visible to all platform funders. Applications are closed, but projects can still be listed with a funding ask.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "2026-07-13",
     "structured": {
@@ -1821,20 +1811,20 @@
     "category": "grants",
     "current_status": "open",
     "current_deadline": "Rolling",
-    "current_details": "Manifund-hosted animal welfare fund led by regrantor Marcus Abramovitch, making rapid early-stage grants of <strong>$25K–$150K</strong> with decisions in <strong>under 1 week</strong>, focused on animals and transformative AI.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "Manifund-hosted animal welfare fund led by regrantor Marcus Abramovitch, making <strong>$25K–$150K</strong> early-stage grants with decisions in <strong>under 1 week</strong>. Focus is animals and transformative AI, with every grant published publicly.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
-      "stipend": "",
+      "stipend": "$25K–$150K",
       "duration": "",
       "location": "",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "auto_tags": [],
-    "content_hash": "5ef34ebf581003ad2c23fb20b4d725e74edc407625622ecc81cfe183514b70de",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "908b8e8d1424e1e22b5b90ac3f88e09271ff865f043146bebd568f9c4263d8d3",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "MARS — Cambridge AI Safety Hub",
@@ -1843,7 +1833,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Not yet announced",
     "current_details": "A part-time, hybrid AI safety research programme pairing <strong>2–4</strong> person teams with mentors across technical safety and governance. Involves <strong>8–15+ hrs/week</strong> with a <strong>1-week</strong> in-person Cambridge kick-off and <strong>8–10 weeks</strong> remote. Unpaid, but <strong>$2k+</strong> compute and travel are covered.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -1864,7 +1854,7 @@
     "current_status": "upcoming",
     "current_deadline": "Applications open mid December 2026 (for Round 1, 2027)",
     "current_details": "Free <strong>14-week</strong> part-time technical AI safety program for APAC talent, built on the ARENA curriculum. Includes <strong>~7.5-hour</strong> Saturday in-person sessions, <strong>2-7 hours</strong> weekly self-study, and a <strong>3-week</strong> research project.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -1885,7 +1875,7 @@
     "current_status": "open",
     "current_deadline": "November 29, 2026",
     "current_details": "AI Safety Camp's 12th edition is an online, part-time research program where team members join one of <strong>32</strong> preselected projects. Collaborators commit <strong>10 hours/week</strong> plus weekly meetings, ending with an online final-presentations conference.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "2026-11-29",
     "structured": {
@@ -1911,7 +1901,7 @@
     "current_status": "unknown",
     "current_deadline": "Not yet announced",
     "current_details": "Dovetail is a research group doing foundational mathematics research to understand the nature of AI agents and help humanity safely navigate powerful AI. Its research agenda is public as a wiki. The page lists no fellowship, <strong>stipend</strong>, or <strong>duration</strong>; a Jobs page is linked.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -1931,20 +1921,20 @@
     "category": "fellowships",
     "current_status": "closed",
     "current_deadline": "Closed - Winter 2027 applications closed November 1, 2026",
-    "current_details": "Generator is a <strong>three-month</strong> residency in Berkeley for AI safety generalists who pitch, build, and ship ecosystem-strengthening projects with mentorship from the AI safety ecosystem. Residents receive an <strong>$8,500/month</strong> stipend and support landing full-time AI safety roles.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "Generator is a <strong>three-month</strong> residency in Berkeley for AI safety generalists who pitch, build, and ship projects with mentorship from the AI safety ecosystem. Residents receive an <strong>$8,500/month</strong> stipend and support landing full-time AI safety roles.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "2026-11-01",
     "structured": {
       "stipend": "$8,500/month",
       "duration": "3 months",
       "location": "Berkeley",
-      "program_dates": "January 18 – April 9, 2027"
+      "program_dates": "January 18 to April 9, 2027"
     },
-    "last_content_change": "2026-11-24T01:13:49.572006+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "auto_tags": [],
-    "content_hash": "a527b2138239ac16a94fad7d60476f5087da907ba68eb661831f881c96159162",
-    "last_analyzed": "2026-11-24T01:13:49.572006+00:00"
+    "content_hash": "e8c2dea7a2b4c1e79695a6881d5493ef227e44b8726bd32c52f10ee08dfc9529",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "AIXI Labs Fellowship",
@@ -1953,19 +1943,19 @@
     "current_status": "closed",
     "current_deadline": "Recurring events",
     "current_details": "Community hub for researchers in Solomonoff induction, AIXI and Universal Algorithmic Intelligence. It runs regular online research and paper-discussion meetings (contact an organizer for a link) and the introductory reading group \"Introduction to Universal Artificial Intelligence\" for newcomers.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
       "stipend": "",
       "duration": "",
-      "location": "",
+      "location": "Online",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "auto_tags": [],
-    "content_hash": "ec07b19075c379ae21d6fdc91e380d22336be6cdca70bbd54b70f63ce342b923",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "98fa19aeec286dd99a308bb85d5d381dd9f9bbf1e0d2368ec80f27ca8c3d15eb",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Frame Fellowship",
@@ -1974,7 +1964,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Cohort 2.0 applications closed August 5, 2026; express interest for the next cycle",
     "current_details": "A <strong>10-week</strong> San Francisco accelerator for content creators making high-quality video about AI's societal and economic impacts. Fellows receive housing, meals, and a <strong>$10,000</strong> stipend, with Independent or Amplifier tracks.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -1995,7 +1985,7 @@
     "current_status": "closed",
     "current_deadline": "May 15, 2026 (closed)",
     "current_details": "The Collective Intelligence Project's pilot Research Fellowship funds <strong>3</strong> remote fellows for <strong>6 months</strong> to produce original research using its proprietary AI attitude, deliberation, and evaluation data. Part-time at <strong>5–10 hrs/week</strong> with a fixed <strong>$9,000</strong> stipend. Open to late-stage PhDs, postdocs, and independent scholars.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "2026-05-15",
     "structured": {
@@ -2021,7 +2011,7 @@
     "current_status": "closed",
     "current_deadline": "Closed - check for next cycle",
     "current_details": "An <strong>8-week</strong>, <strong>fully funded</strong> in-person research and engineering residency in Cambridge, UK. Residents tackle cybersecurity and hardware-enabled verification projects for frontier AI with expert mentors, alongside talks, poster sessions and a live-in cohort community.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2046,25 +2036,25 @@
     "category": "fellowships",
     "current_status": "open",
     "current_deadline": "Applications open since November 22, 2026; no closing date listed",
-    "current_details": "Heron pairs experienced cybersecurity professionals (<strong>5+ years</strong>) with AI security field leaders on proof-of-concept, benchmark and defensive research projects. Commitment is <strong>8-30 hours/week</strong> over <strong>3 months</strong>, remote-first with London, Tel Aviv and San Francisco hubs. Unpaid, but teams receive <strong>$1,000+</strong> compute and up to <strong>$5K</strong> conference travel.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "Heron pairs <strong>5+ years</strong> experienced cybersecurity professionals with AI security field leaders on proof-of-concept, benchmark and defensive research projects. <strong>8-30 hours/week</strong> over <strong>3 months</strong>, remote-first with London, Tel Aviv and San Francisco hubs. Unpaid; teams receive <strong>$1,000+</strong> compute and up to <strong>$5K</strong> conference travel.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
-      "stipend": "Unpaid",
+      "stipend": "",
       "duration": "3 months",
-      "location": "Remote, London, Tel Aviv & San Francisco",
+      "location": "Remote-first; London, Tel Aviv & San Francisco",
       "program_dates": "March 1 – May 24, 2027"
     },
-    "last_content_change": "2026-11-24T01:13:49.572006+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "tags": [
       "security"
     ],
     "auto_tags": [
       "security"
     ],
-    "content_hash": "b89171709931355ad3571796dc53a33240d2a1577454813010167f9d748ea943",
-    "last_analyzed": "2026-11-24T01:13:49.572006+00:00"
+    "content_hash": "495a66a35e4ebece429f59cf1f125e85b4da12642ae7b228a05631b2712dbcf9",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "CBAI AIxBiosecurity Fellowship",
@@ -2073,7 +2063,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Summer 2027 cohort (applications open early 2027)",
     "current_details": "Fully-funded research fellowship in Harvard Square, Cambridge MA, on AI-enabled biological risk, covering dangerous capability evals, safeguards, threat modeling and DNA synthesis screening. Fellows receive a <strong>$15,000</strong> stipend, housing, meals and ~<strong>$1,500/week</strong> compute credits over <strong>10 weeks</strong>. Requires legal US work authorization.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2099,7 +2089,7 @@
     "current_status": "open",
     "current_deadline": "Not yet announced",
     "current_details": "Intensive <strong>7-day</strong> in-person bootcamp in London training senior security professionals to threat-model and defend frontier AI systems, including LLM, infrastructure, and weight security. Fully funded for <strong>20</strong> places; requires <strong>7+ years</strong> security experience.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2125,7 +2115,7 @@
     "current_status": "closed",
     "current_deadline": "Not yet announced",
     "current_details": "In-person, <strong>fully funded</strong> training in securing frontier AI. A technical track offers hands-on labs on frontier models and agents for security and ML practitioners, and a policy track builds AI security literacy for policymakers. Each cohort meets in one host location with globally drawn participants.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2153,7 +2143,7 @@
     "current_status": "closed",
     "current_deadline": "Not yet announced",
     "current_details": "The <strong>six-month</strong> Policy Entrepreneurship Fellowship lets participants advance policy ideas as <strong>part-time</strong> FAS affiliates. Fellows receive a <strong>$5,000</strong> stipend, expert guidance, FAS programming access, and professional editing services. The page gives no application window.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2174,7 +2164,7 @@
     "current_status": "closed",
     "current_deadline": "Closed - check for next cycle",
     "current_details": "A bipartisan, part-time program building technically informed AI policy expertise for U.S. government and think-tank professionals. Requires <strong>5 hours per week</strong> over <strong>12 weeks</strong>, offered <strong>free</strong> in person in D.C. or remotely.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2200,7 +2190,7 @@
     "current_status": "closed",
     "current_deadline": "Closed - check for next cycle",
     "current_details": "Part-time virtual courses in AI law and policy, plus DC workshops and a research fellowship for students and early-career professionals. Courses run <strong>several weeks</strong> each, and fellowship eligibility requires completing a Vista course. All 2026 courses and workshops have concluded.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2226,7 +2216,7 @@
     "current_status": "unknown",
     "current_deadline": "Rolling",
     "current_details": "Singapore-based hub bridging governments, academia and industry on trustworthy frontier AI, with applied technical governance research. Runs the Singapore AI Safety Fellowship for researchers and Frontier AI Security Training (FAST) for policymakers and practitioners. Hiring globally.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2250,9 +2240,9 @@
     "url": "https://techstatecraft.org/",
     "category": "policy-internships",
     "current_status": "unknown",
-    "current_deadline": "",
-    "current_details": "Non-partisan AI policy research initiative in Washington, DC, covering the AI transition, US-China competition, semiconductor supply chains, export controls and compute infrastructure. The page links to a Careers section but lists no specific internship, role, stipend, duration or application deadline.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_deadline": "Not yet announced",
+    "current_details": "Non-partisan AI policy research initiative based in <strong>Washington, DC</strong>, covering the AI transition, US-China competition, semiconductor supply chains, export controls and compute infrastructure. The Careers page is linked, but no specific role, <strong>stipend</strong>, <strong>duration</strong> or application deadline is listed.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2261,15 +2251,15 @@
       "location": "Washington, DC",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-24T01:13:49.572006+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "tags": [
       "governance"
     ],
     "auto_tags": [
       "governance"
     ],
-    "content_hash": "32e94ed14f149280873fce0dcaa1784fe9b7d5d4c2621558d0e4f123be8effcf",
-    "last_analyzed": "2026-11-24T01:13:49.572006+00:00"
+    "content_hash": "3b7cdce21b5802a06f841bdb3159928b75decb125045ce7741f8008d6febda0d",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Secure AI Project",
@@ -2277,8 +2267,8 @@
     "category": "policy-internships",
     "current_status": "unknown",
     "current_deadline": "Not yet announced",
-    "current_details": "Secure AI Project is a San Francisco nonprofit that develops and advocates pragmatic policies to reduce risks of severe harm from advanced AI, with a focus on <strong>California</strong> legislation. Its Careers page lists no specific openings.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "Secure AI Project is a San Francisco nonprofit that develops and advocates pragmatic policies to reduce risks of severe harm from advanced AI. It focuses on <strong>California</strong> and federal legislation. No specific openings are listed.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2287,15 +2277,15 @@
       "location": "San Francisco, CA",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-24T01:13:49.572006+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "tags": [
       "governance"
     ],
     "auto_tags": [
       "governance"
     ],
-    "content_hash": "0c57d17210e844a4f81691f1acb9e4854d6f52f719230aad3bc23bd383d8e3fe",
-    "last_analyzed": "2026-11-24T01:13:49.572006+00:00"
+    "content_hash": "3f3060936b0cbd4ee6b00e6b6d7862c5f67551419dacabbe5c3cbe2d1fc8391a",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "SAIGE Incubator — Safe AI Germany",
@@ -2303,25 +2293,25 @@
     "category": "fellowships",
     "current_status": "expression_of_interest",
     "current_deadline": "Not yet announced",
-    "current_details": "Part-time, remote research fellowship where newcomers join small teams with expert mentors across four tracks. Commitment is <strong>5–20 hours/week</strong> for <strong>3 months</strong>, with an optional extension.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "Part-time, remote research fellowship pairing newcomers with expert mentors in small teams across four tracks. Commitment is <strong>5–20 hours/week</strong> for <strong>3 months</strong>, with an optional extension.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
       "stipend": "",
-      "duration": "3 months plus an optional extension",
+      "duration": "3 months",
       "location": "Remote",
-      "program_dates": "Spring 2026 cohort: Apr 27 – Jul 31, 2026"
+      "program_dates": "Spring 2026 cohort: Apr 27 – Jul 31, 2026 (ended); next cohort to be announced"
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "tags": [
       "governance"
     ],
     "auto_tags": [
       "governance"
     ],
-    "content_hash": "c2cf21ec9b6f29170dec53fcb6cc3e9ae5df0816e677a2cc213d8c35a0ca3ca5",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "05cb4083d1af5a625c16b0eb3a4c222f0b9b0fcbb64dd441b076f347038931f7",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "BlueDot Impact — Incubator Week",
@@ -2329,8 +2319,8 @@
     "category": "startups",
     "current_status": "expression_of_interest",
     "current_deadline": "Not yet announced",
-    "current_details": "A <strong>5-day</strong>, all-expenses-paid founder sprint in San Francisco where you and a potential co-founder test-drive building an AI safety organization. Pitches can win up to <strong>$200k</strong> in grant funding. Open to people in AI safety, biosecurity, cyber or other catastrophic-risk fields. No polished idea needed.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "A <strong>5-day</strong>, all-expenses-paid founder sprint in <strong>San Francisco</strong> where you and a potential co-founder test-drive building an AI safety organization. Pitches can win up to <strong>$200k</strong> in grant funding. Open to AI safety, biosecurity, cyber and other catastrophic-risk professionals. No polished idea needed.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2339,10 +2329,10 @@
       "location": "San Francisco",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-24T01:13:49.572006+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "auto_tags": [],
-    "content_hash": "34edd5e58bf55de9d209675d52963fb767ea716f4854a07a42ebc1091d88491a",
-    "last_analyzed": "2026-11-24T01:13:49.572006+00:00"
+    "content_hash": "620676a93fcf5ccd2153c34e7483c257ed36f0e2544b5a385bc7d768be17ec15",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Neolithic",
@@ -2350,8 +2340,8 @@
     "category": "jobs",
     "current_status": "open",
     "current_deadline": "Rolling",
-    "current_details": "Neolithic is an engineering-first nonprofit in <strong>San Francisco</strong> building infrastructure to automate defensive AI safety research, including RIDArena, a configurable control evaluation setting. It is hiring and lists open roles on its careers page.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "An <strong>engineering-first nonprofit</strong> in <strong>San Francisco</strong> building infrastructure to automate defensive AI safety research. Current projects include RIDArena, a configurable control evaluation setting, plus swarm infrastructure, simulated AI labs, and cyber ranges. Open roles are listed on its careers page.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2360,31 +2350,31 @@
       "location": "San Francisco",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "auto_tags": [],
-    "content_hash": "9659ddd2e4706488db881a59e5fb04533f9482be65f23cbb2b53340fbb078336",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "18a33746885171341c122b415138d110ef7c7a2ae285b871ed234c51164c3285",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "d_model",
     "url": "https://dmodel.ai/",
     "category": "jobs",
-    "current_status": "expression_of_interest",
+    "current_status": "open",
     "current_deadline": "Rolling",
-    "current_details": "Fundamental AI research lab building RL environments that train LLM agents to do open-ended interpretability and alignment research. Career interest is collected through a general Hiring Interest Form, and three Member of Technical Staff roles are listed as open, with a <strong>Summer 2027</strong> intern cohort.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "d_model is a fundamental AI research lab building RL environments that train LLM agents to do open-ended interpretability and alignment research. It has three open Member of Technical Staff roles: Alignment, Generalist (Supercompute), and Training & RL Research.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
       "stipend": "",
       "duration": "",
       "location": "",
-      "program_dates": "Summer 2027"
+      "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "auto_tags": [],
-    "content_hash": "702f7edab45b2a5a06e3517b75382ccfc045d28543d83ff10bed5ee966e838e7",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "e5babfe36c077f144821dc43a4f7f741a878ac0d9d2fe026a8580bb50773ad99",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Allelo",
@@ -2393,7 +2383,7 @@
     "current_status": "closed",
     "current_deadline": "Closed - application deadline was November 1, 2026",
     "current_details": "Allelo is a research organization studying how AI agents interact with other agents and how this affects their safety-relevant behaviors. It builds techniques to evaluate risk-relevant AI behaviors outside labs, currently focusing on <strong>susceptibility to influence</strong>.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "2026-11-01",
     "structured": {
@@ -2412,9 +2402,9 @@
     "url": "https://resi.org/",
     "category": "jobs",
     "current_status": "expression_of_interest",
-    "current_deadline": "Inaugural workshop December 4, 2026",
-    "current_details": "RESI is an independent nonprofit in <strong>Cambridge, MA</strong> building provable 'safe by design' foundations for superintelligence, modeled on modern cryptography. It runs an inaugural Safe-by-Design Superintelligence workshop on <strong>December 4, 2026</strong>, plus a reading group and seminars.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_deadline": "Not yet announced",
+    "current_details": "RESI is an independent AI safety nonprofit in <strong>Cambridge, MA</strong> building provable 'safe by design' foundations for superintelligence, modeled on modern cryptography. It runs research programs, seminars, workshops, and a reading group, with no open application listed.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2423,10 +2413,10 @@
       "location": "Cambridge, MA",
       "program_dates": "December 4, 2026"
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "auto_tags": [],
-    "content_hash": "6f91b6881504867cd86007914f9f16fd21f80131ca9cbaca66cb2f0ee8cb5bc3",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "e8e2129498b3d8631ef004958ce1cd9492651cdc384423480bbc4dcf8e10e7ee",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Verified Mechanisms",
@@ -2435,7 +2425,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Rolling",
     "current_details": "Independent, grant-funded research project using frontier LLM agents to generate theorems about transformer internals, machine-checked in Lean 4. Outputs include an open-source multi-agent harness, the xorformer theorem ledger, and an oral paper at the NeurIPS 2026 AutoMLR Workshop. No formal application; contact via Discord or hello@verifiedmechanisms.ai.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2456,7 +2446,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Rolling",
     "current_details": "PauseAI welcomes <strong>spontaneous applications</strong> from people who want to contribute to its mission to pause frontier AI development in a paid role. Send a CV and brief cover letter to vacancies@pauseai.info. Applications are kept on file for future openings, but a response isn't guaranteed.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2477,7 +2467,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Not yet announced",
     "current_details": "ML4Good's flagship <strong>free</strong> residential bootcamp for entering technical AI safety research. Food, accommodation and teaching are provided; travel may be reimbursed. Covers transformers, LLM agents, interpretability, RLHF, evaluations and governance, with a <strong>2-day</strong> capstone. Requires a technical background and some coding experience. Regional cohorts run in English.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2498,7 +2488,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "Free, personalized career advising for experienced professionals moving into AI risk reduction. Includes a dedicated advisor, <strong>resume and mock-interview</strong> support, expert workshops, self-paced courses, and direct introductions to AI risk organizations.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2524,7 +2514,7 @@
     "current_status": "unknown",
     "current_deadline": "",
     "current_details": "Open CC BY 4.0 datasets and tools for identifying, prioritizing and managing AI risks, including a repository of <strong>1,700+</strong> risks from <strong>65</strong> frameworks and <strong>2,206</strong> mitigations from <strong>47</strong> frameworks. Also includes an AI Incident Tracker, company disclosures from the <strong>200</strong> largest companies, and the AI Risk Navigator. No applications; newsletter and partnership contact.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2550,7 +2540,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "ALIGN, a Japanese non-profit working on AI alignment research, community building and outreach, is recruiting volunteer staff for events, community management, PR, research, website and administration. Ideally <strong>3–4+ hours/week</strong> with basic admin/IT skills; English welcomed. A paid <strong>1–2 days/week</strong> role may be discussed. Apply via the Contact form.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2571,7 +2561,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Check site for the next forum",
     "current_details": "Invite-based forum series bringing together AI, cybersecurity and national security experts to secure powerful AI models, with editions in <strong>Las Vegas</strong> (alongside DEF CON), <strong>DC</strong>, <strong>Tel Aviv</strong> and <strong>Paris</strong>. Fiscally sponsored by Hack Club.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2592,8 +2582,8 @@
     "category": "phd",
     "current_status": "unknown",
     "current_deadline": "Not yet announced",
-    "current_details": "Research group at ELLIS Institute Tübingen developing technical solutions to reduce risks from general-purpose AI, including autonomous LLM agent alignment, AI evaluations, and generalization. Team of <strong>four</strong> PhD students and one intern, based in <strong>Tübingen, Germany</strong>.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "Research group at ELLIS Institute Tübingen developing technical solutions to reduce risks from general-purpose AI, including autonomous LLM agent alignment, AI evaluations, and generalization. Team of <strong>four</strong> PhD students and <strong>one</strong> intern, based in Tübingen, Germany.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2602,10 +2592,10 @@
       "location": "Tübingen, Germany",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "auto_tags": [],
-    "content_hash": "559612dd6ca329a0576e78189581dec43a46333fbe770ad8bce295fffac2c554",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "9337d1e35fba524cd7ccc3620586f55fbfae57e9df83a3cc4c8b60ea8131f3a4",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "EA Funds — Transformative AI Fund",
@@ -2614,7 +2604,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "Early-stage, fast grants for individuals, new organizations, and existing organizations launching new transformative AI projects, focused on reducing catastrophic AI risks. Typical grants are <strong>$10k–$150k</strong>, rarely over <strong>$300k</strong>. Biosecurity and nuclear work are excluded unless they intersect with AI.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2634,20 +2624,25 @@
     "category": "jobs",
     "current_status": "open",
     "current_deadline": "Rolling",
-    "current_details": "Anthropic's careers board lists <strong>71</strong> AI Research & Engineering roles and <strong>70</strong> Applied AI roles, including Anthropic Fellows tracks in AI Safety & Security and ML Systems & RL. Offices span San Francisco, New York, Seattle, London, Zürich, Tokyo and remote-friendly US.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "Anthropic's careers board lists <strong>75</strong> AI Research & Engineering roles and <strong>72</strong> Applied AI roles, including Anthropic Fellows tracks in AI Safety & Security, ML Systems & RL, and Economics & Policy. Offices span San Francisco, New York, Seattle, London, Zürich, Tokyo and remote-friendly US.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
       "stipend": "",
       "duration": "",
-      "location": "San Francisco, New York City, Seattle, London, Zürich, Tokyo, Remote-Friendly US (and other listed offices)",
+      "location": "Multiple offices",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
-    "auto_tags": [],
-    "content_hash": "be0de1d7cba597075e259ca44e48804c5e79be767abfe8f868b01f63a314ea96",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
+    "auto_tags": [
+      "security"
+    ],
+    "content_hash": "adc7e094e7e7aa008b099e9f185085bad114279d970191f7566c0367e72c1a79",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00",
+    "tags": [
+      "security"
+    ]
   },
   {
     "name": "Google DeepMind — Careers",
@@ -2656,7 +2651,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "Careers page for <strong>Google DeepMind</strong> roles across research, engineering, product and operations, including Research Engineer, Software Engineer and Product Manager positions. Roles cover frontier models, Gemini, robotics and responsibility work, with a published <strong>interview process</strong> and <strong>locations</strong> listed on the page.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2676,36 +2671,29 @@
     "category": "jobs",
     "current_status": "open",
     "current_deadline": "Rolling",
-    "current_details": "The UK government's AI Security Institute is hiring researchers, engineers, policy analysts and operators, mainly in <strong>London</strong> with regional government offices. Benefits include a <strong>28.97%</strong> pension contribution, <strong>25 days</strong> annual leave, and visa sponsorship for technical roles.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "UK government AI Security Institute hiring researchers, engineers, policy analysts and operators across technical and non-technical roles. Based mainly in <strong>London</strong> with regional government offices; benefits include <strong>25 days</strong> annual leave and employer pension contributions up to <strong>14.75%</strong>. Technical roles offer visa sponsorship.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
       "stipend": "",
       "duration": "",
-      "location": "London, UK (also Birmingham, Cardiff, Darlington, Edinburgh, Salford, Bristol)",
+      "location": "London, UK (regional offices in Birmingham, Cardiff, Darlington, Edinburgh, Salford, Bristol)",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
-    "tags": [
-      "biosecurity",
-      "security"
-    ],
-    "auto_tags": [
-      "biosecurity",
-      "security"
-    ],
-    "content_hash": "e91dc3647b2d5d2a10e806bcb5c6f41f93a76ad17655cf96b84cc5718d1c398e",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
+    "auto_tags": [],
+    "content_hash": "09f924f9776ba2d336b06755ea6a75d4c44f8adb7268af4515ed8b97e455478e",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "US CAISSI (NIST) — Careers",
     "url": "https://www.nist.gov/caissi/careers-caissi",
     "category": "jobs",
     "current_status": "closed",
-    "current_deadline": "Closed - check for next cycle",
-    "current_details": "NIST's CAISSI careers page for pre-deployment evaluation of frontier AI models. Roles are <strong>in-person</strong> in Washington, DC and San Francisco and require <strong>US citizenship</strong>. All teams currently state they are not hiring; Applied Systems participates in the NRC Research Associateship Program (<strong>February and August</strong> cycles).",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_deadline": "Recurring events",
+    "current_details": "U.S. government research unit (NIST) evaluating frontier AI models before deployment, with teams in agent security, applied systems, chem/bio, cyber and frontier assessment. Roles are <strong>in-person</strong> in <strong>Washington, DC</strong> and <strong>San Francisco</strong> and require <strong>US citizenship</strong>.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2714,7 +2702,7 @@
       "location": "Washington, DC & San Francisco",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-24T01:13:49.572006+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "tags": [
       "biosecurity",
       "security"
@@ -2723,29 +2711,29 @@
       "biosecurity",
       "security"
     ],
-    "content_hash": "4732c2439c7c0afa726599d9e073a2a1e98086a195caaf224b812c9763789460",
-    "last_analyzed": "2026-11-24T01:13:49.572006+00:00"
+    "content_hash": "44fc1f8bb4de6e06c040e0e3a72d95effe241459f00e217049da1566270ac998",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Constellation Visiting Fellowship",
     "url": "https://constellation.org/programs/visiting-fellowship",
     "category": "fellowships",
-    "current_status": "open",
-    "current_deadline": "Spring 2027 cohort (applications open)",
-    "current_details": "A lightly-structured <strong>3–6 month</strong> funded fellowship for <strong>full-time</strong> AI safety researchers, working from Constellation's <strong>Berkeley</strong> research center. No stipend, but housing, travel and meals are covered, with access to <strong>100+</strong> researchers. New cohort each quarter; visa support available.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_status": "closed",
+    "current_deadline": "Closed - check for next cycle",
+    "current_details": "A lightly-structured fellowship for <strong>full-time</strong> AI safety researchers to work from Constellation's <strong>Berkeley</strong> research center for <strong>3-6 months</strong>. No stipend, but housing, travel, and meals are covered, with access to <strong>100+</strong> researchers. A new cohort opens each quarter.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
-      "stipend": "None",
-      "duration": "3–6 months",
-      "location": "Berkeley, CA",
+      "stipend": "",
+      "duration": "3-6 months",
+      "location": "Berkeley",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-24T01:13:49.572006+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "auto_tags": [],
-    "content_hash": "33c6c1a707b94d0732cfa2a02f4bf595b0c3cda351999e214a8b553075154115",
-    "last_analyzed": "2026-11-24T01:13:49.572006+00:00"
+    "content_hash": "ba0d0254a4676d82759bad7a96035de2be24d97932085da87d39271a21cdf888",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Constellation Founders Residency",
@@ -2754,7 +2742,7 @@
     "current_status": "closed",
     "current_deadline": "Applications closed November 15, 2026",
     "current_details": "A <strong>six-month</strong> in-person residency in <strong>Berkeley</strong> for <strong>3 to 6</strong> founding teams building AI safety and security organizations. Free to join with <strong>no equity taken</strong>, including desks, a Residency Partner, hiring help, and funder introductions. Teams of up to <strong>four</strong> people may apply.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "2026-11-15",
     "structured": {
@@ -2774,8 +2762,8 @@
     "category": "jobs",
     "current_status": "open",
     "current_deadline": "Rolling",
-    "current_details": "Alignment research nonprofit hiring on a rolling basis for Research Scientist (Scalable Oversight), Research Engineer (Automation), Lean Engineer and Security Engineer roles. Several other rounds are paused but still accept applications. Successful referrals receive a <strong>$5k</strong> payment.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "Alignment research institute hiring on a rolling basis for Research Scientist (Scalable Oversight), Research Engineer (Automation), Lean Engineer and Security Engineer roles. Paused rounds still accept applications. Successful referrals receive a <strong>$5k</strong> payment.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2784,10 +2772,10 @@
       "location": "",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-24T01:13:49.572006+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "auto_tags": [],
-    "content_hash": "3a8f7f6b832ae51db73e40f5f44754c8eadda48b6ef1f03a3eca6d141c8404d0",
-    "last_analyzed": "2026-11-24T01:13:49.572006+00:00"
+    "content_hash": "4b587e9abbbb9298a860ebab8b781143c3f24e21fbcb42ef06cb8e836014b52c",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Epoch AI — Careers",
@@ -2795,8 +2783,8 @@
     "category": "jobs",
     "current_status": "open",
     "current_deadline": "Rolling",
-    "current_details": "Epoch AI, a research institute tracking AI compute, data, algorithms and capabilities, has open roles for <strong>Researcher/Senior Researcher</strong>, Software Engineer (Cybersecurity Benchmarks), Social Video Producer and Design Lead. It also accepts expressions of interest, including for Special Projects Associate roles.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "Epoch AI, a research institute tracking AI progress, has open roles including Researcher/Senior Researcher, Research Engineer/Software Engineer (Cybersecurity Benchmarks), Social Video Producer and Design Lead. It also accepts expressions of interest for future openings.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2805,10 +2793,10 @@
       "location": "",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "auto_tags": [],
-    "content_hash": "2fab4c081e3f02891f0a7defc082d3f8a7f9fae28e07537f0ac2c33437ce1c7b",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "a99b5962931a9f70b182722d0f5a90d1f78d23484fe98b06081a00c009bd66db",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Palisade Research",
@@ -2817,7 +2805,7 @@
     "current_status": "open",
     "current_deadline": "Not yet announced",
     "current_details": "Palisade Research studies AI agent capabilities and motivations, including shutdown resistance and autonomous hacking, to understand loss-of-control risk. Its work spans technical research, policy engagement and institutional preparedness. The Careers page lists no specific roles, locations or deadlines.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2837,8 +2825,8 @@
     "category": "jobs",
     "current_status": "open",
     "current_deadline": "Rolling",
-    "current_details": "SaferAI, a <strong>Paris</strong>-based nonprofit, is hiring a Founding Engineer (Infrastructure) and a Research Scientist/Engineer, both on its Evaluations team. The roles focus on helping leading AI companies manage risk. Listed openings include apply links; no closing date is shown.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "SaferAI, a Paris-based nonprofit, is hiring for three roles: Founding Engineer (Infrastructure), Research Scientist/Engineer on its Evaluations team, and Talent Lead. The Evaluations roles focus on helping leading AI companies manage <strong>risk</strong>. Location: <strong>Paris, France</strong>.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2847,19 +2835,19 @@
       "location": "Paris, France",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-24T01:13:49.572006+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "auto_tags": [],
-    "content_hash": "0cb105d24f9f2e489ded7487f17a051980b8ecee743f4e4718d0b672d309aa4b",
-    "last_analyzed": "2026-11-24T01:13:49.572006+00:00"
+    "content_hash": "d4864a5d9b170537fca45044a2fbb25fa49c74f702ca44585f07837103bdb52a",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Eleos AI Research",
     "url": "https://eleosai.org/",
     "category": "jobs",
     "current_status": "open",
-    "current_deadline": "Rolling",
-    "current_details": "Nonprofit research organisation investigating <strong>AI sentience</strong>, wellbeing and moral patienthood, advising frontier AI companies and policymakers. The homepage lists no specific open roles, locations or deadlines; hiring appears occasional.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_deadline": "Not yet announced",
+    "current_details": "Nonprofit research organisation studying <strong>AI consciousness</strong>, welfare and moral patienthood, advising frontier AI companies and policymakers. The careers page lists no specific open roles, locations or deadlines; hiring appears occasional.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2868,36 +2856,36 @@
       "location": "",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-24T01:13:49.572006+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "auto_tags": [],
-    "content_hash": "943109427f62da1333b42b89dbe55ce9d47b289136418cc7f92ca462af96247f",
-    "last_analyzed": "2026-11-24T01:13:49.572006+00:00"
+    "content_hash": "e195ad80efc022ffad85d8532294d0d029bba74824041076d787c6cdc4cdd058",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Talos Network",
     "url": "https://www.talosnetwork.org/",
     "category": "policy-internships",
-    "current_status": "open",
-    "current_deadline": "December 6, 2026",
-    "current_details": "Talos Network trains people for European AI governance careers and places them at think tanks and policy organisations. The <strong>7-week</strong> Talos Fellowship suits early-career applicants and includes an optional <strong>6-month</strong> stipended placement. The Policy Leaders Programme serves professionals with <strong>8+ years</strong> experience, and Talos Incubator Europe backs founders with a monthly stipend.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_status": "expression_of_interest",
+    "current_deadline": "Spring 2027 applications closed December 6, 2026; express interest for Autumn 2027 cohorts",
+    "current_details": "Talos Network trains people for European AI governance careers and places them at think tanks and policy organisations. The <strong>7-week</strong> Talos Fellowship suits early-career applicants and includes an optional <strong>6-month</strong> stipended placement. The Policy Leaders Programme serves professionals with <strong>8+ years</strong> experience.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
-    "deadline_iso": "2026-12-06",
+    "deadline_iso": "",
     "structured": {
       "stipend": "",
       "duration": "7 weeks",
       "location": "Europe",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "tags": [
       "governance"
     ],
     "auto_tags": [
       "governance"
     ],
-    "content_hash": "2a3b9fbd4d4efc1ad600930cc2d720e477625e434cc50321478d5ca443681b63",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "bf7dcc32707592a41dc1056749e0fa74328fdffc2f73637653b333eefdabe387",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Astera Residency",
@@ -2906,7 +2894,7 @@
     "current_status": "open",
     "current_deadline": "January 7, 2027",
     "current_details": "Astera's fully funded <strong>12–18 month</strong> residency in Emeryville, California supports entrepreneurial innovators building public goods across AI research, neuroscience, life sciences, open science and deep tech. Residents receive a <strong>$125K–$250K</strong> salary, a project budget of up to <strong>$2M</strong>, compute and workspace.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "2027-01-07",
     "structured": {
@@ -2925,21 +2913,26 @@
     "url": "https://aixbiosecurity.org/",
     "category": "fellowships",
     "current_status": "closed",
-    "current_deadline": "Winter 2027 applications closed — join the mailing list for future rounds",
-    "current_details": "ERA's fully funded AIxBio Research Fellowship brings researchers and entrepreneurs in AI, life sciences and policy to Cambridge, UK for <strong>10 weeks</strong> in person to tackle open problems in AI-enabled biological risk. Fellows work on concrete projects with expert mentors and research managers, with <strong>6mo+</strong> Research Scholar positions for the most promising.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_deadline": "Winter 2027 applications closed",
+    "current_details": "ERA's <strong>fully funded</strong> AIxBio Research Fellowship brings researchers and entrepreneurs across AI, life sciences and policy to Cambridge, UK for <strong>10 weeks</strong> in person. Fellows tackle open problems in AI-enabled biological risk with expert mentors, and the most promising can continue as <strong>6mo+</strong> Research Scholars.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
-      "stipend": "Fully funded",
-      "duration": "10 weeks, in person",
+      "stipend": "",
+      "duration": "10 weeks",
       "location": "Cambridge, UK",
       "program_dates": "18 Jan – 26 Mar 2027"
     },
-    "last_content_change": "2026-11-19T03:50:05.846914+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "tags": [
       "biosecurity"
-    ]
+    ],
+    "auto_tags": [
+      "biosecurity"
+    ],
+    "content_hash": "45638e2029831c975c479a9dab07112da765c3d1348f0dcdd22a488a88388ea7",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Pivotal — Frontier Biodefense Fellowship",
@@ -2948,7 +2941,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "2027 dates to be announced",
     "current_details": "A <strong>15-week</strong> full-time biodefense fellowship at LISA in London, working on frontier threats such as PPE, biohardening and pathogen detection, with weekly 1:1 mentorship. Receives a <strong>£15K–£18K</strong> stipend plus travel and housing support; open to PhD students, early-career professionals and strong undergrads.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2972,9 +2965,9 @@
     "url": "https://councilonstrategicrisks.org/about/opportunities/",
     "category": "policy-internships",
     "current_status": "closed",
-    "current_deadline": "Closed - check for next cycle",
-    "current_details": "Short-term fellowship for early- and mid-career practitioners to connect with mentors and build policy pathways on reducing deliberate biological-weapons risk. This listing shows no stipend, duration, location or eligibility details.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_deadline": "Not yet announced",
+    "current_details": "Short-term <strong>Research Fellow</strong> offerings in the Biosecurity and Emerging Technology Fellowships for early- and mid-career practitioners. Fellows connect with mentors and build policy pathways. The page lists no stipend, duration, location or eligibility details.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -2983,15 +2976,15 @@
       "location": "",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-24T01:13:49.572006+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "tags": [
       "biosecurity"
     ],
     "auto_tags": [
       "biosecurity"
     ],
-    "content_hash": "6de7c8be63feb4d7cc5ec3cbb184715e00ab2cae436acc8c1043799884adae69",
-    "last_analyzed": "2026-11-24T01:13:49.572006+00:00"
+    "content_hash": "4f3936fe06b9edb5060b1038dad9f3ef44e4c30b633d18babaeeabcf4e81143e",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Johns Hopkins CHS — Emerging Leaders in Biosecurity",
@@ -3000,7 +2993,7 @@
     "current_status": "closed",
     "current_deadline": "Closed — 2027 class selected; applications usually open in August",
     "current_details": "The field's flagship part-time fellowship, running since 2012 with <strong>300+</strong> alumni across government, science and policy. Over <strong>10 months</strong> fellows attend two workshops and a symposium, with travel covered and no relocation. Needs a <strong>master's or doctorate</strong>, PhD enrolment, or <strong>3+ years</strong> of relevant experience.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -3019,26 +3012,26 @@
     "url": "https://bluedot.org/courses/biosecurity",
     "category": "community",
     "current_status": "open",
-    "current_deadline": "December 27, 2026 (part-time); January 3, 2027 (intensive)",
-    "current_details": "A <strong>free</strong>, cohort-based online course on preventing pandemics as AI raises biological risk, for researchers, builders, scientists and policy people. <strong>No biology background</strong> needed. About <strong>30 hours</strong> over <strong>6 days</strong> (intensive) or <strong>6 weeks</strong> (part-time). Graduates can access BlueDot grants.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_deadline": "December 27, 2026",
+    "current_details": "A <strong>free</strong>, cohort-based online biosecurity course on preventing pandemics as AI raises biological risk. <strong>No biology background</strong> needed. Takes about <strong>30 hours</strong> over <strong>6 days</strong> (intensive) or <strong>6 weeks</strong> (part-time).",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "2026-12-27",
     "structured": {
       "stipend": "",
       "duration": "6 days (intensive) or 6 weeks (part-time), about 30 hours total",
       "location": "Online",
-      "program_dates": "Jan 4 – Feb 14, 2027 (part-time); Jan 11 – Jan 16, 2027 (intensive)"
+      "program_dates": "Part-time: 4 Jan – 14 Feb, 2027 (apply by 27 Dec 2026); Intensive: 11 Jan – 16 Jan, 2027 (apply by 3 Jan 2027); Intensive: 1 Feb – 6 Feb, 2027 (apply by 24 Jan 2027); Part-time: 15 Feb – 28 Mar, 2027 (apply by 7 Feb 2027)"
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "tags": [
       "biosecurity"
     ],
     "auto_tags": [
       "biosecurity"
     ],
-    "content_hash": "e0a361f89c254667ea428fdf46e7eaa75b4fb81770ac0eedb24a88977774a8a8",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "4711f6f7b1d4a696fa06d246cdbc852fe0c0dcc32c72cca8edb4172887457d30",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "BlueDot — Career Transition Grants",
@@ -3046,8 +3039,8 @@
     "category": "grants",
     "current_status": "open",
     "current_deadline": "Rolling",
-    "current_details": "Funding for a defined period of full-time transition into <strong>AI safety</strong> or biosecurity work, with advising, targeted introductions and community. Grants range from <strong>$20k–$200k</strong>. The application takes about <strong>45 minutes</strong>, with decisions in about <strong>2 weeks</strong>.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "Funding for a defined period of full-time transition into <strong>AI safety</strong> or biosecurity work, with advising, targeted introductions and community. Grants range from <strong>$20k–$200k</strong>, and the application takes about <strong>45 minutes</strong>.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -3056,19 +3049,19 @@
       "location": "",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-30T22:11:06.822482+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "auto_tags": [],
-    "content_hash": "e54c33854800a613fe409a28e2214c915de72b54405409818f37a3d3023aeae7",
-    "last_analyzed": "2026-11-30T22:11:06.822482+00:00"
+    "content_hash": "c8808dab235cab5ada40c3f343b6436d0f3368807ca7a4d9356b6f3f24caaf49",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Coefficient Giving — Biosecurity & Pandemic Preparedness",
     "url": "https://coefficientgiving.org/funds/biosecurity-pandemic-preparedness/",
     "category": "grants",
     "current_status": "closed",
-    "current_deadline": "2026 open call closed May 11, 2026",
-    "current_details": "Funds work against catastrophic biological risks from advanced biotechnology and AI, including pandemic-proof PPE, metagenomic detection, Far-UVC and DNA synthesis screening. Has made <strong>170+ grants</strong> totalling <strong>$360M+</strong>. Proposals can be emailed to the team, but the bar is high.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_deadline": "Closed - check for next cycle",
+    "current_details": "Funds work against catastrophic biological risks from advanced biotechnology and AI, including <strong>pandemic-proof respiratory protection</strong>, metagenomic sequencing, Far-UVC disinfection and DNA synthesis screening. Has made <strong>170+ grants</strong> totalling <strong>$360M+</strong>.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "2026-05-11",
     "structured": {
@@ -3077,15 +3070,15 @@
       "location": "",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-24T01:13:49.572006+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "tags": [
       "biosecurity"
     ],
     "auto_tags": [
       "biosecurity"
     ],
-    "content_hash": "ed15b5e65642d98d144abd595b2fee57c2270087c221c8766712c49523fb85dc",
-    "last_analyzed": "2026-11-24T01:13:49.572006+00:00"
+    "content_hash": "96247ddae7e8a9f9fa9eb87f017f88e888384c8eca324f42fd604678b83f97cc",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Fourth Eon Biosecurity Institute — Fellowships & RFPs",
@@ -3093,25 +3086,25 @@
     "category": "grants",
     "current_status": "open",
     "current_deadline": "Rolling",
-    "current_details": "Fourth Eon funds people to scope new biosecurity programs, offering up to <strong>$75,000</strong> over <strong>three months</strong> as a solo Program Architect or two-person team. Researchers already holding a fellowship are welcome. Email a short PDF proposal to programs@fourtheon.bio.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "Fourth Eon funds people to scope new biosecurity programs, hosted as an individual Program Architect or two-person team. Up to <strong>$75,000</strong> per program over <strong>three months</strong>. Researchers with their own fellowship or career transition grant are welcome.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
-      "stipend": "$75K",
+      "stipend": "Up to $75K per program",
       "duration": "3 months",
       "location": "",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-24T01:13:49.572006+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "tags": [
       "biosecurity"
     ],
     "auto_tags": [
       "biosecurity"
     ],
-    "content_hash": "eed390a8ac24c3a2ded2df18d80c4d625617b2034fba28c58f14fa03ae1e4673",
-    "last_analyzed": "2026-11-24T01:13:49.572006+00:00"
+    "content_hash": "6b6dc40b5a7016cf321b1f4fd8c7bd1faa1c77a4b76f669d34258f53c817d90c",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "SecureBio",
@@ -3119,8 +3112,8 @@
     "category": "jobs",
     "current_status": "open",
     "current_deadline": "Rolling",
-    "current_details": "SecureBio hires for AI bio capabilities evaluations, metagenomic early-warning detection, and modeling, NGS, lab, field and talent roles. <strong>Most roles are in-person in Cambridge, MA</strong>; overseas applicants are welcome, visa sponsorship may be considered, and general applications are accepted.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "current_details": "SecureBio hires across AI bio capabilities evaluations, detection, modeling, lab, operations and policy roles to protect against biological threats. <strong>Most roles are in-person in Cambridge, MA</strong>; exceptional remote applications may be considered, overseas applicants are welcome, and visa sponsorship may be considered. General applications are accepted.",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -3129,15 +3122,15 @@
       "location": "Cambridge, MA",
       "program_dates": ""
     },
-    "last_content_change": "2026-11-24T01:13:49.572006+00:00",
+    "last_content_change": "2026-12-07T22:38:40.761577+00:00",
     "tags": [
       "biosecurity"
     ],
     "auto_tags": [
       "biosecurity"
     ],
-    "content_hash": "ef15f33054708b1ca78bead9d3c910c87276b86a1ed139be0bc2aa5848d6d810",
-    "last_analyzed": "2026-11-24T01:13:49.572006+00:00"
+    "content_hash": "0258d7989b96f62eca5239a999ed97a076667493b712ae0a8a0b38ff4fd7426f",
+    "last_analyzed": "2026-12-07T22:38:40.761577+00:00"
   },
   {
     "name": "Centre for Long-Term Resilience (CLTR)",
@@ -3146,7 +3139,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "<strong>London</strong> think tank advising the UK government on AI, biosecurity and risk management, with a dedicated Biosecurity Policy Unit. Lists live roles and runs a rolling open call for contractors on AI, biosecurity and AI–bio work.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -3167,7 +3160,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Rolling",
     "current_details": "The Frontier Model Forum is an industry body of frontier AI developers working on AI safety and security, spanning AI-Bio, AI-Cyber, AI-Nuclear, AI Security and frontier safety frameworks. No specific roles are posted; candidates can send a cover letter and resume to careers@frontiermodelforum.org at any time.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -3188,7 +3181,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "Biodefense startup building systems that detect biological threats and design medical countermeasures in real time. Hiring <strong>8</strong> full-time on-site roles: <strong>6</strong> engineering and <strong>2</strong> operations, in New York and San Francisco.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -3214,7 +3207,7 @@
     "current_status": "expression_of_interest",
     "current_deadline": "Rolling",
     "current_details": "Red Queen Bio is an <strong>AI-powered biodefense startup</strong> building countermeasures against engineered biological threats as frontier AI advances. No roles are currently posted, but speculative applications are welcome by CV and note to jobs@redqueen.bio.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -3240,7 +3233,7 @@
     "current_status": "closed",
     "current_deadline": "Not yet announced",
     "current_details": "IBBIS is a Geneva-based Swiss non-profit safeguarding modern bioscience through the open-source <strong>Commec</strong> sequence screening tool, customer screening, and international biosecurity standards. The careers page lists <strong>no open roles</strong>; new positions are posted there and on LinkedIn.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -3266,7 +3259,7 @@
     "current_status": "closed",
     "current_deadline": "Closed - check for next cycle",
     "current_details": "Cambridge, UK community growing biosecurity and pandemic preparedness through events, career resources and teaching. Its <strong>7-week</strong> introductory Pandemic Prevention Fellowship runs once per term in Cambridge. The autumn cohort is currently in progress.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -3292,7 +3285,7 @@
     "current_status": "open",
     "current_deadline": "January 31, 2027",
     "current_details": "Oxford Biosecurity Group runs part-time biosecurity research projects and an online Introduction to Biosecurity course. Apply to its talent database if you want to lead biosecurity projects; applications are reviewed in the next round. Sign up to the mailing list for other roles.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "2027-01-31",
     "structured": {
@@ -3318,7 +3311,7 @@
     "current_status": "unknown",
     "current_deadline": "",
     "current_details": "Substack newsletter digesting updates from organisations working to reduce <strong>global catastrophic biological risks</strong>, covering biosecurity, pandemic preparedness, biosafety, dual-use, public health and AI-Bio. Written by Tessa Alexanian, with <strong>over 1,000</strong> subscribers.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -3339,7 +3332,7 @@
     "current_status": "open",
     "current_deadline": "January 29, 2027 (11:59 p.m. ET)",
     "current_details": "Paid <strong>10-week</strong> remote-first summer fellowship from the Institute for Law & AI for law students, lawyers and researchers working on AI law and governance, with optional in-person time in Cambridge (UK) or Washington, DC. Stipends are <strong>$1,800/week</strong> for US-based fellows or <strong>£1,000/week</strong> for EU/UK-based fellows.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "2027-01-29",
     "structured": {
@@ -3365,7 +3358,7 @@
     "current_status": "open",
     "current_deadline": "Rolling",
     "current_details": "ControlAI is hiring <strong>on-site, full-time</strong> staff in Washington D.C. and London, including a (Senior) Policy Advisor role in D.C. <strong>Exceptional Talent</strong> applications are open for US and global candidates.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
@@ -3391,7 +3384,7 @@
     "current_status": "open",
     "current_deadline": "",
     "current_details": "Living guide for AI safety people applying to join the staffs of newly elected <strong>U.S. Congress</strong> members and governors, who are hiring over the next <strong>2–3 months</strong>. Covers eligibility (most paid roles need U.S. citizenship), which jobs and offices to target, and where to send a resume.",
-    "last_checked": "2026-11-30T22:11:06.822482+00:00",
+    "last_checked": "2026-12-07T22:38:40.761577+00:00",
     "js_only": false,
     "deadline_iso": "",
     "structured": {
